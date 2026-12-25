@@ -1,0 +1,2282 @@
+[
+ {
+  "id": "p5-0001",
+  "part": 5,
+  "topic": "office",
+  "level": 1,
+  "questions": [
+   {
+    "id": "p5-0001",
+    "prompt": "Ms. Carter reviewed the sales report ____ before sending it to the director.",
+    "choices": [
+     {
+      "id": "c1",
+      "text": "caring",
+      "whyWrong": "意思是「關懷他人的」形容詞，不能修飾動詞"
+     },
+     {
+      "id": "c2",
+      "text": "care",
+      "whyWrong": "名詞或原形動詞，放在完整句子後面沒有文法功能"
+     },
+     {
+      "id": "c3",
+      "text": "carefully"
+     },
+     {
+      "id": "c4",
+      "text": "careful",
+      "whyWrong": "形容詞，只能修飾名詞或接在連綴動詞後，不能修飾動詞 reviewed"
+     }
+    ],
+    "answerId": "c3",
+    "explanation": "句子已有主詞、動詞、受詞，空格修飾動詞 reviewed，要用副詞 carefully（仔細地）。",
+    "tags": [
+     "詞性"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p5-0002",
+  "part": 5,
+  "topic": "hr",
+  "level": 1,
+  "questions": [
+   {
+    "id": "p5-0002",
+    "prompt": "The human resources team made a final ____ about the new vacation policy.",
+    "choices": [
+     {
+      "id": "c1",
+      "text": "decisively",
+      "whyWrong": "副詞，不能當 made 的受詞"
+     },
+     {
+      "id": "c2",
+      "text": "decision"
+     },
+     {
+      "id": "c3",
+      "text": "decide",
+      "whyWrong": "原形動詞，形容詞 final 後面需要名詞"
+     },
+     {
+      "id": "c4",
+      "text": "decisive",
+      "whyWrong": "形容詞，final 後面仍缺少被修飾的名詞"
+     }
+    ],
+    "answerId": "c2",
+    "explanation": "冠詞 a 加形容詞 final 後面要接名詞。make a decision 是「做決定」的固定搭配。",
+    "tags": [
+     "詞性"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p5-0003",
+  "part": 5,
+  "topic": "marketing",
+  "level": 2,
+  "questions": [
+   {
+    "id": "p5-0003",
+    "prompt": "The new advertising campaign was surprisingly ____ among younger shoppers.",
+    "choices": [
+     {
+      "id": "c1",
+      "text": "popularize",
+      "whyWrong": "原形動詞，不能直接接在 was 後面"
+     },
+     {
+      "id": "c2",
+      "text": "popularly",
+      "whyWrong": "副詞，was 後面需要形容詞說明主詞的狀態"
+     },
+     {
+      "id": "c3",
+      "text": "popular"
+     },
+     {
+      "id": "c4",
+      "text": "popularity",
+      "whyWrong": "名詞，前面有副詞 surprisingly，不能修飾名詞"
+     }
+    ],
+    "answerId": "c3",
+    "explanation": "was 後面需要補語，又被副詞 surprisingly 修飾，所以用形容詞 popular（受歡迎的）。",
+    "tags": [
+     "詞性"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p5-0004",
+  "part": 5,
+  "topic": "manufacturing",
+  "level": 3,
+  "questions": [
+   {
+    "id": "p5-0004",
+    "prompt": "Employees must receive written ____ from a supervisor before operating the machinery.",
+    "choices": [
+     {
+      "id": "c1",
+      "text": "authoritative",
+      "whyWrong": "形容詞，意思是「有權威的」，後面仍缺名詞"
+     },
+     {
+      "id": "c2",
+      "text": "authorization"
+     },
+     {
+      "id": "c3",
+      "text": "authorized",
+      "whyWrong": "過去分詞或形容詞，不能當 receive 的受詞"
+     },
+     {
+      "id": "c4",
+      "text": "authorize",
+      "whyWrong": "原形動詞，形容詞 written 後面需要名詞"
+     }
+    ],
+    "answerId": "c2",
+    "explanation": "receive 需要受詞，且被 written 修飾，要用名詞 authorization（授權）。",
+    "tags": [
+     "詞性"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p5-0005",
+  "part": 5,
+  "topic": "travel",
+  "level": 1,
+  "questions": [
+   {
+    "id": "p5-0005",
+    "prompt": "Mr. Ito ____ to Bangkok last Monday to meet with a client.",
+    "choices": [
+     {
+      "id": "c1",
+      "text": "flew"
+     },
+     {
+      "id": "c2",
+      "text": "flies",
+      "whyWrong": "現在式，與過去時間 last Monday 不符"
+     },
+     {
+      "id": "c3",
+      "text": "will fly",
+      "whyWrong": "未來式，與過去時間 last Monday 不符"
+     },
+     {
+      "id": "c4",
+      "text": "has flown",
+      "whyWrong": "現在完成式不能和明確的過去時間 last Monday 連用"
+     }
+    ],
+    "answerId": "c1",
+    "explanation": "last Monday 是明確的過去時間，動詞用過去簡單式 flew。",
+    "tags": [
+     "動詞時態"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p5-0006",
+  "part": 5,
+  "topic": "finance",
+  "level": 2,
+  "questions": [
+   {
+    "id": "p5-0006",
+    "prompt": "By the time the auditors arrive tomorrow, we ____ all of the files.",
+    "choices": [
+     {
+      "id": "c1",
+      "text": "organized",
+      "whyWrong": "過去式，與未來時間 tomorrow 不符"
+     },
+     {
+      "id": "c2",
+      "text": "had organized",
+      "whyWrong": "過去完成式要搭配過去的時間點"
+     },
+     {
+      "id": "c3",
+      "text": "will have organized"
+     },
+     {
+      "id": "c4",
+      "text": "have organized",
+      "whyWrong": "現在完成式不能表示「到未來某時間點之前完成」"
+     }
+    ],
+    "answerId": "c3",
+    "explanation": "「By the time + 現在式」指未來某時間點，在那之前完成的動作用未來完成式 will have organized。",
+    "tags": [
+     "動詞時態"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p5-0007",
+  "part": 5,
+  "topic": "technology",
+  "level": 2,
+  "questions": [
+   {
+    "id": "p5-0007",
+    "prompt": "Since the software was updated in June, the number of complaints ____ steadily.",
+    "choices": [
+     {
+      "id": "c1",
+      "text": "had decreased",
+      "whyWrong": "過去完成式要搭配另一個過去時間點，這裡是一直持續到現在"
+     },
+     {
+      "id": "c2",
+      "text": "will decrease",
+      "whyWrong": "未來式，與「自六月以來」不符"
+     },
+     {
+      "id": "c3",
+      "text": "has decreased"
+     },
+     {
+      "id": "c4",
+      "text": "decrease",
+      "whyWrong": "複數形動詞，與單數主詞 the number 不一致，時態也不對"
+     }
+    ],
+    "answerId": "c3",
+    "explanation": "「since + 過去時間」表示從那時持續到現在，主要子句用現在完成式；主詞 the number 是單數，所以用 has decreased。",
+    "tags": [
+     "動詞時態"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p5-0008",
+  "part": 5,
+  "topic": "purchasing",
+  "level": 1,
+  "questions": [
+   {
+    "id": "p5-0008",
+    "prompt": "All orders placed before noon ____ on the same day.",
+    "choices": [
+     {
+      "id": "c1",
+      "text": "are shipped"
+     },
+     {
+      "id": "c2",
+      "text": "ships",
+      "whyWrong": "第三人稱單數動詞，與複數主詞 orders 不一致"
+     },
+     {
+      "id": "c3",
+      "text": "to ship",
+      "whyWrong": "不定詞不能單獨當句子的動詞"
+     },
+     {
+      "id": "c4",
+      "text": "shipping",
+      "whyWrong": "現在分詞不能單獨當句子的動詞"
+     }
+    ],
+    "answerId": "c1",
+    "explanation": "placed before noon 是修飾 orders 的分詞片語，句子缺主要動詞。四個選項中只有 are shipped 既是動詞又符合複數主詞 orders。商業英文也會說 orders ship，但主詞是複數，不能用 ships。",
+    "tags": [
+     "主被動"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p5-0009",
+  "part": 5,
+  "topic": "housing",
+  "level": 2,
+  "questions": [
+   {
+    "id": "p5-0009",
+    "prompt": "The lobby is currently being ____ and will reopen next week.",
+    "choices": [
+     {
+      "id": "c1",
+      "text": "renovating",
+      "whyWrong": "大廳不會自己翻修，being 後面要接過去分詞表示被動"
+     },
+     {
+      "id": "c2",
+      "text": "renovate",
+      "whyWrong": "原形動詞，不能接在 being 後面"
+     },
+     {
+      "id": "c3",
+      "text": "renovation",
+      "whyWrong": "名詞，接在 being 後會變成「大廳是一項翻修」，語意不通"
+     },
+     {
+      "id": "c4",
+      "text": "renovated"
+     }
+    ],
+    "answerId": "c4",
+    "explanation": "is being + 過去分詞是現在進行被動，表示大廳「正在被整修」，所以用 renovated。",
+    "tags": [
+     "主被動"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p5-0010",
+  "part": 5,
+  "topic": "events",
+  "level": 2,
+  "questions": [
+   {
+    "id": "p5-0010",
+    "prompt": "Anyone ____ in volunteering at the festival should contact Ms. Bell.",
+    "choices": [
+     {
+      "id": "c1",
+      "text": "interests",
+      "whyWrong": "名詞複數或第三人稱動詞，放在這裡會與 should contact 形成兩個動詞"
+     },
+     {
+      "id": "c2",
+      "text": "interest",
+      "whyWrong": "名詞或原形動詞，不能放在 anyone 後面當修飾語"
+     },
+     {
+      "id": "c3",
+      "text": "interested"
+     },
+     {
+      "id": "c4",
+      "text": "interesting",
+      "whyWrong": "意思是「令人感到有趣的」，用來形容事物的特質"
+     }
+    ],
+    "answerId": "c3",
+    "explanation": "Anyone (who is) interested in 表示「任何有興趣的人」。人感到有興趣用過去分詞 interested。",
+    "tags": [
+     "分詞"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p5-0011",
+  "part": 5,
+  "topic": "manufacturing",
+  "level": 3,
+  "questions": [
+   {
+    "id": "p5-0011",
+    "prompt": "____ in 1952, the company is now the largest furniture maker in the region.",
+    "choices": [
+     {
+      "id": "c1",
+      "text": "Found",
+      "whyWrong": "這裡會被看成 find 的過去式或 found 的原形，不能引導這個分詞片語"
+     },
+     {
+      "id": "c2",
+      "text": "Founded"
+     },
+     {
+      "id": "c3",
+      "text": "Founding",
+      "whyWrong": "主動分詞，但公司是「被創立」的"
+     },
+     {
+      "id": "c4",
+      "text": "To found",
+      "whyWrong": "不定詞表示目的，與過去年份 1952 不符"
+     }
+    ],
+    "answerId": "c2",
+    "explanation": "分詞片語的主詞是 the company，公司是被創立的，所以用過去分詞 Founded（創立）。",
+    "tags": [
+     "分詞"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p5-0012",
+  "part": 5,
+  "topic": "office",
+  "level": 1,
+  "questions": [
+   {
+    "id": "p5-0012",
+    "prompt": "Mr. Hill asked the interns to submit ____ reports by Friday.",
+    "choices": [
+     {
+      "id": "c1",
+      "text": "them",
+      "whyWrong": "受格，不能放在名詞 reports 前表示所有"
+     },
+     {
+      "id": "c2",
+      "text": "their"
+     },
+     {
+      "id": "c3",
+      "text": "theirs",
+      "whyWrong": "所有格代名詞，後面不能再接名詞"
+     },
+     {
+      "id": "c4",
+      "text": "they",
+      "whyWrong": "主格，只能當主詞"
+     }
+    ],
+    "answerId": "c2",
+    "explanation": "空格後有名詞 reports，需要所有格形容詞；指的是 the interns，所以用 their。",
+    "tags": [
+     "代名詞"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p5-0013",
+  "part": 5,
+  "topic": "dining",
+  "level": 2,
+  "questions": [
+   {
+    "id": "p5-0013",
+    "prompt": "The head chef prepared the entire dinner by ____.",
+    "choices": [
+     {
+      "id": "c1",
+      "text": "himself"
+     },
+     {
+      "id": "c2",
+      "text": "him",
+      "whyWrong": "受格，by him 若指主廚本人，必須改用反身代名詞"
+     },
+     {
+      "id": "c3",
+      "text": "his",
+      "whyWrong": "所有格，後面需要接名詞才能表達清楚的意思"
+     },
+     {
+      "id": "c4",
+      "text": "he",
+      "whyWrong": "主格，不能放在介系詞 by 後面"
+     }
+    ],
+    "answerId": "c1",
+    "explanation": "by oneself 表示「獨自、靠自己」，主詞是 the head chef，所以用 himself。",
+    "tags": [
+     "代名詞"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p5-0014",
+  "part": 5,
+  "topic": "health",
+  "level": 1,
+  "questions": [
+   {
+    "id": "p5-0014",
+    "prompt": "The clinic will be closed ____ Monday, May 4, for staff training.",
+    "choices": [
+     {
+      "id": "c1",
+      "text": "of",
+      "whyWrong": "表示所屬，不用來表示時間點"
+     },
+     {
+      "id": "c2",
+      "text": "on"
+     },
+     {
+      "id": "c3",
+      "text": "at",
+      "whyWrong": "用於鐘點時刻，例如 at nine o'clock"
+     },
+     {
+      "id": "c4",
+      "text": "in",
+      "whyWrong": "用於月份、年份或較長的期間，不用於特定日期"
+     }
+    ],
+    "answerId": "c2",
+    "explanation": "星期與特定日期前面用介系詞 on。",
+    "tags": [
+     "介系詞"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p5-0015",
+  "part": 5,
+  "topic": "purchasing",
+  "level": 2,
+  "questions": [
+   {
+    "id": "p5-0015",
+    "prompt": "Payment must be received ____ ten days of the purchase date.",
+    "choices": [
+     {
+      "id": "c1",
+      "text": "until",
+      "whyWrong": "表示持續到某時間點，後面不接「一段時間 + of」"
+     },
+     {
+      "id": "c2",
+      "text": "among",
+      "whyWrong": "用於三者以上的人或物之間，不表示期限"
+     },
+     {
+      "id": "c3",
+      "text": "within"
+     },
+     {
+      "id": "c4",
+      "text": "since",
+      "whyWrong": "表示從某個過去時間點起，與期限的意思不合"
+     }
+    ],
+    "answerId": "c3",
+    "explanation": "「within + 一段時間 + of」表示「在某日期起算的多久之內」。",
+    "tags": [
+     "介系詞"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p5-0016",
+  "part": 5,
+  "topic": "travel",
+  "level": 2,
+  "questions": [
+   {
+    "id": "p5-0016",
+    "prompt": "____ the flight was delayed, Ms. Novak arrived in time for the meeting.",
+    "choices": [
+     {
+      "id": "c1",
+      "text": "Despite",
+      "whyWrong": "介系詞，後面只能接名詞，不能接完整子句"
+     },
+     {
+      "id": "c2",
+      "text": "Because",
+      "whyWrong": "表示原因，但班機延誤不會是她準時趕到的理由"
+     },
+     {
+      "id": "c3",
+      "text": "Although"
+     },
+     {
+      "id": "c4",
+      "text": "Unless",
+      "whyWrong": "表示「除非」，與已經發生的事實不符"
+     }
+    ],
+    "answerId": "c3",
+    "explanation": "空格後是完整子句，且「班機延誤」與「準時抵達」語意相反，用連接詞 Although（雖然）。",
+    "tags": [
+     "連接詞"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p5-0017",
+  "part": 5,
+  "topic": "housing",
+  "level": 2,
+  "questions": [
+   {
+    "id": "p5-0017",
+    "prompt": "The tenant ____ lives on the third floor has requested a parking space.",
+    "choices": [
+     {
+      "id": "c1",
+      "text": "whose",
+      "whyWrong": "後面必須接名詞，這裡接的是動詞 lives"
+     },
+     {
+      "id": "c2",
+      "text": "whom",
+      "whyWrong": "受格，不能當子句動詞 lives 的主詞"
+     },
+     {
+      "id": "c3",
+      "text": "who"
+     },
+     {
+      "id": "c4",
+      "text": "which",
+      "whyWrong": "用來指事物，不能指人 the tenant"
+     }
+    ],
+    "answerId": "c3",
+    "explanation": "先行詞 the tenant 是人，且關係子句缺主詞，所以用 who。",
+    "tags": [
+     "關係代名詞"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p5-0018",
+  "part": 5,
+  "topic": "technology",
+  "level": 3,
+  "questions": [
+   {
+    "id": "p5-0018",
+    "prompt": "The latest version of the software runs much ____ than the previous one.",
+    "choices": [
+     {
+      "id": "c1",
+      "text": "more fast",
+      "whyWrong": "fast 的比較級是在字尾加 er，不加 more"
+     },
+     {
+      "id": "c2",
+      "text": "faster"
+     },
+     {
+      "id": "c3",
+      "text": "fast",
+      "whyWrong": "原級，後面有 than，需要比較級"
+     },
+     {
+      "id": "c4",
+      "text": "fastest",
+      "whyWrong": "最高級，不與 than 連用"
+     }
+    ],
+    "answerId": "c2",
+    "explanation": "句中有 than，需要比較級；much 可用來加強比較級，所以用 faster。",
+    "tags": [
+     "比較級"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p5-0019",
+  "part": 5,
+  "topic": "hr",
+  "level": 1,
+  "questions": [
+   {
+    "id": "p5-0019",
+    "prompt": "The company plans to ____ ten new employees before the busy season.",
+    "choices": [
+     {
+      "id": "c1",
+      "text": "hire"
+     },
+     {
+      "id": "c2",
+      "text": "earn",
+      "whyWrong": "「賺取」，受詞通常是金錢或名聲"
+     },
+     {
+      "id": "c3",
+      "text": "rent",
+      "whyWrong": "「租用」房屋或物品，不用於僱用正職員工"
+     },
+     {
+      "id": "c4",
+      "text": "borrow",
+      "whyWrong": "「借入」，不用於招募員工"
+     }
+    ],
+    "answerId": "c1",
+    "explanation": "句意是在旺季前「僱用」十名新員工，用 hire。",
+    "tags": [
+     "字義辨析"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p5-0020",
+  "part": 5,
+  "topic": "dining",
+  "level": 1,
+  "questions": [
+   {
+    "id": "p5-0020",
+    "prompt": "Because the restaurant is so popular, we suggest making a ____ in advance.",
+    "choices": [
+     {
+      "id": "c1",
+      "text": "celebration",
+      "whyWrong": "「慶祝活動」，與餐廳熱門需要提早做的事無關"
+     },
+     {
+      "id": "c2",
+      "text": "destination",
+      "whyWrong": "「目的地」，不與 making 搭配，意思也不通"
+     },
+     {
+      "id": "c3",
+      "text": "profession",
+      "whyWrong": "「職業」，與句意無關"
+     },
+     {
+      "id": "c4",
+      "text": "reservation"
+     }
+    ],
+    "answerId": "c4",
+    "explanation": "餐廳很熱門，所以建議提前「訂位」，make a reservation 是固定說法。",
+    "tags": [
+     "字義辨析"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p5-0021",
+  "part": 5,
+  "topic": "finance",
+  "level": 2,
+  "questions": [
+   {
+    "id": "p5-0021",
+    "prompt": "Employees should keep all receipts so that the company can ____ them for travel costs.",
+    "choices": [
+     {
+      "id": "c1",
+      "text": "purchase",
+      "whyWrong": "「購買」，受詞 them 指員工，意思不通"
+     },
+     {
+      "id": "c2",
+      "text": "deduct",
+      "whyWrong": "「扣除」，句型是 deduct something from，不能接人"
+     },
+     {
+      "id": "c3",
+      "text": "donate",
+      "whyWrong": "「捐贈」，句型是 donate something to，且與報帳無關"
+     },
+     {
+      "id": "c4",
+      "text": "reimburse"
+     }
+    ],
+    "answerId": "c4",
+    "explanation": "保留收據是為了讓公司「報銷」費用，reimburse someone for something 是固定句型。",
+    "tags": [
+     "字義辨析"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p5-0022",
+  "part": 5,
+  "topic": "marketing",
+  "level": 2,
+  "questions": [
+   {
+    "id": "p5-0022",
+    "prompt": "The store will ____ a new line of winter coats next month.",
+    "choices": [
+     {
+      "id": "c1",
+      "text": "attend",
+      "whyWrong": "「出席」，受詞是會議或活動"
+     },
+     {
+      "id": "c2",
+      "text": "launch"
+     },
+     {
+      "id": "c3",
+      "text": "inform",
+      "whyWrong": "「通知」，受詞是人"
+     },
+     {
+      "id": "c4",
+      "text": "arrive",
+      "whyWrong": "不及物動詞，不能直接接受詞"
+     }
+    ],
+    "answerId": "c2",
+    "explanation": "launch a new line 表示「推出新系列」產品。",
+    "tags": [
+     "字義辨析"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p5-0023",
+  "part": 5,
+  "topic": "events",
+  "level": 2,
+  "questions": [
+   {
+    "id": "p5-0023",
+    "prompt": "The outdoor ceremony was ____ until Sunday because of the heavy rain.",
+    "choices": [
+     {
+      "id": "c1",
+      "text": "postponed"
+     },
+     {
+      "id": "c2",
+      "text": "reminded",
+      "whyWrong": "「提醒」，受詞是人，典禮不能被提醒"
+     },
+     {
+      "id": "c3",
+      "text": "persuaded",
+      "whyWrong": "「說服」，受詞是人"
+     },
+     {
+      "id": "c4",
+      "text": "predicted",
+      "whyWrong": "「預測」，與 until Sunday 不能搭配"
+     }
+    ],
+    "answerId": "c1",
+    "explanation": "因大雨而「延到」星期日，用 be postponed until。",
+    "tags": [
+     "字義辨析"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p5-0024",
+  "part": 5,
+  "topic": "technology",
+  "level": 3,
+  "questions": [
+   {
+    "id": "p5-0024",
+    "prompt": "Regular software updates are ____ to protecting customers' personal data.",
+    "choices": [
+     {
+      "id": "c1",
+      "text": "rural",
+      "whyWrong": "「鄉村的」，與句意無關"
+     },
+     {
+      "id": "c2",
+      "text": "fluent",
+      "whyWrong": "「流利的」，用來形容語言能力"
+     },
+     {
+      "id": "c3",
+      "text": "vital"
+     },
+     {
+      "id": "c4",
+      "text": "vacant",
+      "whyWrong": "「空著的」，用來形容房間或職缺"
+     }
+    ],
+    "answerId": "c3",
+    "explanation": "be vital to 表示「對…極為重要」。定期更新對保護個資很重要。",
+    "tags": [
+     "字義辨析"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p5-0025",
+  "part": 5,
+  "topic": "manufacturing",
+  "level": 2,
+  "questions": [
+   {
+    "id": "p5-0025",
+    "prompt": "All factory visitors are required to ____ with the safety regulations.",
+    "choices": [
+     {
+      "id": "c1",
+      "text": "observe",
+      "whyWrong": "可表示「遵守」，但直接接受詞，不加 with"
+     },
+     {
+      "id": "c2",
+      "text": "comply"
+     },
+     {
+      "id": "c3",
+      "text": "follow",
+      "whyWrong": "意思相近，但直接接受詞，不加 with"
+     },
+     {
+      "id": "c4",
+      "text": "obey",
+      "whyWrong": "意思相近，但是及物動詞，直接接受詞，不加 with"
+     }
+    ],
+    "answerId": "c2",
+    "explanation": "comply with 是固定搭配，表示「遵守」規定。其他動詞都不需要 with。",
+    "tags": [
+     "搭配詞"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p5-0026",
+  "part": 5,
+  "topic": "office",
+  "level": 1,
+  "questions": [
+   {
+    "id": "p5-0026",
+    "prompt": "Please ____ attention to the instructions on the last page of the form.",
+    "choices": [
+     {
+      "id": "c1",
+      "text": "spend",
+      "whyWrong": "「花費」時間或金錢，不與 attention 搭配"
+     },
+     {
+      "id": "c2",
+      "text": "make",
+      "whyWrong": "不與 attention 搭配，常見的是 make an effort"
+     },
+     {
+      "id": "c3",
+      "text": "do",
+      "whyWrong": "不與 attention 搭配"
+     },
+     {
+      "id": "c4",
+      "text": "pay"
+     }
+    ],
+    "answerId": "c4",
+    "explanation": "pay attention to 是固定搭配，表示「注意」。",
+    "tags": [
+     "搭配詞"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p5-0027",
+  "part": 5,
+  "topic": "hr",
+  "level": 2,
+  "questions": [
+   {
+    "id": "p5-0027",
+    "prompt": "Full-time employees are ____ for health insurance after three months.",
+    "choices": [
+     {
+      "id": "c1",
+      "text": "likely",
+      "whyWrong": "「很可能」，後面接 to 加動詞"
+     },
+     {
+      "id": "c2",
+      "text": "able",
+      "whyWrong": "「能夠」，後面接 to 加動詞"
+     },
+     {
+      "id": "c3",
+      "text": "capable",
+      "whyWrong": "「有能力的」，搭配 of 而不是 for"
+     },
+     {
+      "id": "c4",
+      "text": "eligible"
+     }
+    ],
+    "answerId": "c4",
+    "explanation": "be eligible for 表示「有資格享有」，符合滿三個月後可享保險的意思。",
+    "tags": [
+     "搭配詞"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p5-0028",
+  "part": 5,
+  "topic": "finance",
+  "level": 3,
+  "questions": [
+   {
+    "id": "p5-0028",
+    "prompt": "The finance director will take the rising cost of materials into ____ when planning the budget.",
+    "choices": [
+     {
+      "id": "c1",
+      "text": "notice",
+      "whyWrong": "正確說法是 take notice of，不用 into"
+     },
+     {
+      "id": "c2",
+      "text": "mind",
+      "whyWrong": "常見的說法是 keep something in mind，不與 take into 搭配"
+     },
+     {
+      "id": "c3",
+      "text": "thought",
+      "whyWrong": "不構成慣用語，正確說法是 give thought to"
+     },
+     {
+      "id": "c4",
+      "text": "account"
+     }
+    ],
+    "answerId": "c4",
+    "explanation": "take something into account 表示「把…納入考量」。",
+    "tags": [
+     "搭配詞"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p5-0029",
+  "part": 5,
+  "topic": "purchasing",
+  "level": 2,
+  "questions": [
+   {
+    "id": "p5-0029",
+    "prompt": "We are pleased to ____ you a ten percent discount on your next order.",
+    "choices": [
+     {
+      "id": "c1",
+      "text": "offer"
+     },
+     {
+      "id": "c2",
+      "text": "explain",
+      "whyWrong": "「解釋」，句型是 explain something to someone"
+     },
+     {
+      "id": "c3",
+      "text": "suggest",
+      "whyWrong": "「建議」，不能接「人 + 物」兩個受詞"
+     },
+     {
+      "id": "c4",
+      "text": "describe",
+      "whyWrong": "「描述」，句型是 describe something to someone，不能接「人 + 物」"
+     }
+    ],
+    "answerId": "c1",
+    "explanation": "offer 可接「人 + 物」兩個受詞，offer a discount 是常見搭配。",
+    "tags": [
+     "搭配詞"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p5-0030",
+  "part": 5,
+  "topic": "health",
+  "level": 3,
+  "questions": [
+   {
+    "id": "p5-0030",
+    "prompt": "Patients who cannot keep an appointment should give the clinic at least 24 hours' ____.",
+    "choices": [
+     {
+      "id": "c1",
+      "text": "advice",
+      "whyWrong": "「建議」，與取消預約無關"
+     },
+     {
+      "id": "c2",
+      "text": "notice"
+     },
+     {
+      "id": "c3",
+      "text": "news",
+      "whyWrong": "「消息」，不與 give 加一段時間搭配"
+     },
+     {
+      "id": "c4",
+      "text": "attention",
+      "whyWrong": "「注意」，正確說法是 pay attention to"
+     }
+    ],
+    "answerId": "c2",
+    "explanation": "give someone notice 表示「事先通知」，前面可加一段時間表示要多早通知。",
+    "tags": [
+     "搭配詞"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p5-0031",
+  "part": 5,
+  "topic": "marketing",
+  "level": 1,
+  "questions": [
+   {
+    "id": "p5-0031",
+    "prompt": "Our new slogan is short, simple, and easy to ____.",
+    "choices": [
+     {
+      "id": "c1",
+      "text": "memory",
+      "whyWrong": "名詞，不定詞 to 後面需要原形動詞"
+     },
+     {
+      "id": "c2",
+      "text": "memorable",
+      "whyWrong": "形容詞，不能接在不定詞 to 後面"
+     },
+     {
+      "id": "c3",
+      "text": "memorably",
+      "whyWrong": "副詞，to 後面仍缺少動詞"
+     },
+     {
+      "id": "c4",
+      "text": "remember"
+     }
+    ],
+    "answerId": "c4",
+    "explanation": "「easy to + 原形動詞」表示「容易…」，所以用動詞 remember。",
+    "tags": [
+     "詞性"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p5-0032",
+  "part": 5,
+  "topic": "technology",
+  "level": 2,
+  "questions": [
+   {
+    "id": "p5-0032",
+    "prompt": "The help desk responded ____ to every question from the staff.",
+    "choices": [
+     {
+      "id": "c1",
+      "text": "prompted",
+      "whyWrong": "動詞過去式，句中已有動詞 responded"
+     },
+     {
+      "id": "c2",
+      "text": "promptly"
+     },
+     {
+      "id": "c3",
+      "text": "promptness",
+      "whyWrong": "名詞，responded 是不及物動詞，後面不能直接接名詞"
+     },
+     {
+      "id": "c4",
+      "text": "prompt",
+      "whyWrong": "形容詞或動詞，不能修飾動詞 responded"
+     }
+    ],
+    "answerId": "c2",
+    "explanation": "空格修飾動詞 responded，要用副詞 promptly（迅速地）。",
+    "tags": [
+     "詞性"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p5-0033",
+  "part": 5,
+  "topic": "housing",
+  "level": 2,
+  "questions": [
+   {
+    "id": "p5-0033",
+    "prompt": "Before signing the lease, read the ____ of the building's shared facilities.",
+    "choices": [
+     {
+      "id": "c1",
+      "text": "descriptively",
+      "whyWrong": "副詞，不能放在 the 和 of 之間當受詞"
+     },
+     {
+      "id": "c2",
+      "text": "description"
+     },
+     {
+      "id": "c3",
+      "text": "descriptive",
+      "whyWrong": "形容詞，後面缺少被修飾的名詞"
+     },
+     {
+      "id": "c4",
+      "text": "describe",
+      "whyWrong": "原形動詞，冠詞 the 後面需要名詞"
+     }
+    ],
+    "answerId": "c2",
+    "explanation": "the 與 of 之間要放名詞，所以用 description（說明）。",
+    "tags": [
+     "詞性"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p5-0034",
+  "part": 5,
+  "topic": "finance",
+  "level": 3,
+  "questions": [
+   {
+    "id": "p5-0034",
+    "prompt": "Investors reacted with ____ optimism to the company's quarterly results.",
+    "choices": [
+     {
+      "id": "c1",
+      "text": "consideration",
+      "whyWrong": "名詞，不能放在 optimism 前面修飾它"
+     },
+     {
+      "id": "c2",
+      "text": "considerable"
+     },
+     {
+      "id": "c3",
+      "text": "consider",
+      "whyWrong": "原形動詞，不能修飾名詞 optimism"
+     },
+     {
+      "id": "c4",
+      "text": "considerably",
+      "whyWrong": "副詞，不能修飾名詞 optimism"
+     }
+    ],
+    "answerId": "c2",
+    "explanation": "空格修飾名詞 optimism，要用形容詞 considerable（相當大的）。",
+    "tags": [
+     "詞性"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p5-0035",
+  "part": 5,
+  "topic": "hr",
+  "level": 1,
+  "questions": [
+   {
+    "id": "p5-0035",
+    "prompt": "Ms. Gupta usually ____ job interviews on Tuesday mornings.",
+    "choices": [
+     {
+      "id": "c1",
+      "text": "conduct",
+      "whyWrong": "第三人稱單數主詞 Ms. Gupta 的現在式動詞要加 s"
+     },
+     {
+      "id": "c2",
+      "text": "to conduct",
+      "whyWrong": "不定詞不能單獨當句子的動詞"
+     },
+     {
+      "id": "c3",
+      "text": "conducts"
+     },
+     {
+      "id": "c4",
+      "text": "conducting",
+      "whyWrong": "現在分詞不能單獨當句子的動詞"
+     }
+    ],
+    "answerId": "c3",
+    "explanation": "usually 表示習慣，用現在簡單式；主詞是第三人稱單數，所以用 conducts。",
+    "tags": [
+     "動詞時態"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p5-0036",
+  "part": 5,
+  "topic": "manufacturing",
+  "level": 2,
+  "questions": [
+   {
+    "id": "p5-0036",
+    "prompt": "The assembly line ____ smoothly when the power suddenly went out.",
+    "choices": [
+     {
+      "id": "c1",
+      "text": "will run",
+      "whyWrong": "未來式，與過去式 went out 的時間不符"
+     },
+     {
+      "id": "c2",
+      "text": "is running",
+      "whyWrong": "現在進行式，與過去式 went out 的時間不符"
+     },
+     {
+      "id": "c3",
+      "text": "was running"
+     },
+     {
+      "id": "c4",
+      "text": "has run",
+      "whyWrong": "現在完成式不能與「when + 過去式」的特定時間點連用"
+     }
+    ],
+    "answerId": "c3",
+    "explanation": "過去某動作正在進行時，另一動作突然發生，進行中的動作用過去進行式 was running。",
+    "tags": [
+     "動詞時態"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p5-0037",
+  "part": 5,
+  "topic": "events",
+  "level": 1,
+  "questions": [
+   {
+    "id": "p5-0037",
+    "prompt": "The awards ceremony will be ____ in the main ballroom.",
+    "choices": [
+     {
+      "id": "c1",
+      "text": "hold",
+      "whyWrong": "原形動詞，不能接在 will be 後面"
+     },
+     {
+      "id": "c2",
+      "text": "holding",
+      "whyWrong": "主動用法需要受詞，而且典禮是「被舉辦」的"
+     },
+     {
+      "id": "c3",
+      "text": "held"
+     },
+     {
+      "id": "c4",
+      "text": "holds",
+      "whyWrong": "第三人稱現在式，不能接在 will be 後面"
+     }
+    ],
+    "answerId": "c3",
+    "explanation": "典禮是「被舉辦」的，用未來被動式 will be + 過去分詞 held。",
+    "tags": [
+     "主被動"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p5-0038",
+  "part": 5,
+  "topic": "dining",
+  "level": 3,
+  "questions": [
+   {
+    "id": "p5-0038",
+    "prompt": "All fresh produce must ____ at a temperature below five degrees.",
+    "choices": [
+     {
+      "id": "c1",
+      "text": "have stored",
+      "whyWrong": "主動完成式，農產品不會自己存放東西"
+     },
+     {
+      "id": "c2",
+      "text": "be stored"
+     },
+     {
+      "id": "c3",
+      "text": "store",
+      "whyWrong": "store 是及物動詞，農產品是「被存放」的，不能用主動"
+     },
+     {
+      "id": "c4",
+      "text": "be storing",
+      "whyWrong": "主動進行式，農產品不會自己存放東西"
+     }
+    ],
+    "answerId": "c2",
+    "explanation": "must 後接原形動詞，而農產品是「被存放」的，所以用被動 be stored。",
+    "tags": [
+     "主被動"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p5-0039",
+  "part": 5,
+  "topic": "travel",
+  "level": 2,
+  "questions": [
+   {
+    "id": "p5-0039",
+    "prompt": "Travelers ____ international flights should arrive three hours early.",
+    "choices": [
+     {
+      "id": "c1",
+      "text": "taking"
+     },
+     {
+      "id": "c2",
+      "text": "took",
+      "whyWrong": "過去式動詞，會與 should arrive 形成兩個主要動詞"
+     },
+     {
+      "id": "c3",
+      "text": "taken",
+      "whyWrong": "過去分詞表示被動，但旅客是主動搭乘班機"
+     },
+     {
+      "id": "c4",
+      "text": "take",
+      "whyWrong": "會與 should arrive 形成兩個主要動詞"
+     }
+    ],
+    "answerId": "c1",
+    "explanation": "句中主要動詞是 should arrive，空格要用分詞修飾 travelers；旅客主動搭機，用現在分詞 taking。",
+    "tags": [
+     "分詞"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p5-0040",
+  "part": 5,
+  "topic": "purchasing",
+  "level": 1,
+  "questions": [
+   {
+    "id": "p5-0040",
+    "prompt": "If you are not satisfied with the product, please return ____ within 30 days.",
+    "choices": [
+     {
+      "id": "c1",
+      "text": "it"
+     },
+     {
+      "id": "c2",
+      "text": "its",
+      "whyWrong": "所有格，後面需要接名詞"
+     },
+     {
+      "id": "c3",
+      "text": "them",
+      "whyWrong": "複數代名詞，但 the product 是單數"
+     },
+     {
+      "id": "c4",
+      "text": "itself",
+      "whyWrong": "反身代名詞，受詞與主詞不同時不能使用"
+     }
+    ],
+    "answerId": "c1",
+    "explanation": "代替單數名詞 the product 並當 return 的受詞，用 it。",
+    "tags": [
+     "代名詞"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p5-0041",
+  "part": 5,
+  "topic": "office",
+  "level": 2,
+  "questions": [
+   {
+    "id": "p5-0041",
+    "prompt": "Ms. Dale finished her part of the presentation, but Mr. Reed has not started ____ yet.",
+    "choices": [
+     {
+      "id": "c1",
+      "text": "he",
+      "whyWrong": "主格，不能當 started 的受詞"
+     },
+     {
+      "id": "c2",
+      "text": "his"
+     },
+     {
+      "id": "c3",
+      "text": "himself",
+      "whyWrong": "反身代名詞指他本人，不能表示「他的部分」"
+     },
+     {
+      "id": "c4",
+      "text": "him",
+      "whyWrong": "指 Mr. Reed 本人，但他要開始的是「他的部分」"
+     }
+    ],
+    "answerId": "c2",
+    "explanation": "這裡表示「他的（部分）」，等於 his part，用所有格代名詞 his。",
+    "tags": [
+     "代名詞"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p5-0042",
+  "part": 5,
+  "topic": "housing",
+  "level": 1,
+  "questions": [
+   {
+    "id": "p5-0042",
+    "prompt": "The new apartment building is located ____ the post office and the bank.",
+    "choices": [
+     {
+      "id": "c1",
+      "text": "among",
+      "whyWrong": "用於三者以上，這裡只有兩個地點"
+     },
+     {
+      "id": "c2",
+      "text": "into",
+      "whyWrong": "表示「進入」的動作方向，不能說明兩地之間的位置"
+     },
+     {
+      "id": "c3",
+      "text": "during",
+      "whyWrong": "表示「在…期間」，後面接時間或活動"
+     },
+     {
+      "id": "c4",
+      "text": "between"
+     }
+    ],
+    "answerId": "c4",
+    "explanation": "between A and B 表示「在 A 與 B 之間」。",
+    "tags": [
+     "介系詞"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p5-0043",
+  "part": 5,
+  "topic": "marketing",
+  "level": 2,
+  "questions": [
+   {
+    "id": "p5-0043",
+    "prompt": "The survey was completed ____ more than 800 customers in one week.",
+    "choices": [
+     {
+      "id": "c1",
+      "text": "at",
+      "whyWrong": "表示地點或時刻，與句意不符"
+     },
+     {
+      "id": "c2",
+      "text": "to",
+      "whyWrong": "表示方向或對象，不表示動作的執行者"
+     },
+     {
+      "id": "c3",
+      "text": "from",
+      "whyWrong": "表示來源，不用來帶出被動句的執行者"
+     },
+     {
+      "id": "c4",
+      "text": "by"
+     }
+    ],
+    "answerId": "c4",
+    "explanation": "被動語態用 by 帶出執行動作的人：問卷是「由」超過 800 名顧客填完的。",
+    "tags": [
+     "介系詞"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p5-0044",
+  "part": 5,
+  "topic": "health",
+  "level": 2,
+  "questions": [
+   {
+    "id": "p5-0044",
+    "prompt": "Please turn off your phone ____ you enter the examination room.",
+    "choices": [
+     {
+      "id": "c1",
+      "text": "despite",
+      "whyWrong": "介系詞，後面只能接名詞，不能接完整子句"
+     },
+     {
+      "id": "c2",
+      "text": "during",
+      "whyWrong": "介系詞，後面只能接名詞，不能接完整子句"
+     },
+     {
+      "id": "c3",
+      "text": "so",
+      "whyWrong": "表示結果，「關掉手機，所以你進入診間」不合邏輯"
+     },
+     {
+      "id": "c4",
+      "text": "before"
+     }
+    ],
+    "answerId": "c4",
+    "explanation": "空格後 you enter 是完整子句，需要連接詞，且語意是「進入之前」先關手機，所以用 before。",
+    "tags": [
+     "連接詞"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p5-0045",
+  "part": 5,
+  "topic": "technology",
+  "level": 3,
+  "questions": [
+   {
+    "id": "p5-0045",
+    "prompt": "The mobile app is not only easy to use ____ completely free of charge.",
+    "choices": [
+     {
+      "id": "c1",
+      "text": "as well",
+      "whyWrong": "放在句尾表示「也」，不能與 not only 連接兩個形容詞"
+     },
+     {
+      "id": "c2",
+      "text": "rather than",
+      "whyWrong": "表示「而不是」，與 not only 的語意衝突"
+     },
+     {
+      "id": "c3",
+      "text": "in addition",
+      "whyWrong": "副詞片語，不能與 not only 搭配連接前後"
+     },
+     {
+      "id": "c4",
+      "text": "but also"
+     }
+    ],
+    "answerId": "c4",
+    "explanation": "not only A but also B 是固定的對等連接詞，表示「不僅 A 而且 B」。",
+    "tags": [
+     "連接詞"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p5-0046",
+  "part": 5,
+  "topic": "hr",
+  "level": 2,
+  "questions": [
+   {
+    "id": "p5-0046",
+    "prompt": "We are looking for an assistant ____ language skills include Spanish and French.",
+    "choices": [
+     {
+      "id": "c1",
+      "text": "whose"
+     },
+     {
+      "id": "c2",
+      "text": "who",
+      "whyWrong": "後面應接動詞，這裡接的是名詞 language skills"
+     },
+     {
+      "id": "c3",
+      "text": "whom",
+      "whyWrong": "受格，不能表示後面名詞 language skills 的所有者"
+     },
+     {
+      "id": "c4",
+      "text": "which",
+      "whyWrong": "用來指事物，也不能表示「助理的」"
+     }
+    ],
+    "answerId": "c1",
+    "explanation": "空格後是名詞 language skills，表示「這位助理的語言能力」，用所有格關係代名詞 whose。",
+    "tags": [
+     "關係代名詞"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p5-0047",
+  "part": 5,
+  "topic": "manufacturing",
+  "level": 2,
+  "questions": [
+   {
+    "id": "p5-0047",
+    "prompt": "The machine ____ was installed last week has already broken down.",
+    "choices": [
+     {
+      "id": "c1",
+      "text": "who",
+      "whyWrong": "用來指人，不能指 the machine"
+     },
+     {
+      "id": "c2",
+      "text": "that"
+     },
+     {
+      "id": "c3",
+      "text": "what",
+      "whyWrong": "本身已包含先行詞，前面不能再有 the machine"
+     },
+     {
+      "id": "c4",
+      "text": "where",
+      "whyWrong": "關係副詞，後面要接完整子句，這裡缺主詞"
+     }
+    ],
+    "answerId": "c2",
+    "explanation": "先行詞 the machine 是物，關係子句又缺主詞，所以用 that。",
+    "tags": [
+     "關係代名詞"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p5-0048",
+  "part": 5,
+  "topic": "travel",
+  "level": 3,
+  "questions": [
+   {
+    "id": "p5-0048",
+    "prompt": "Of the three hotels we visited, the Grand Pine is the ____ to the airport.",
+    "choices": [
+     {
+      "id": "c1",
+      "text": "closer",
+      "whyWrong": "比較級用於兩者之間，這裡是三間飯店"
+     },
+     {
+      "id": "c2",
+      "text": "close",
+      "whyWrong": "原級，the 加三者比較的語境需要最高級"
+     },
+     {
+      "id": "c3",
+      "text": "closest"
+     },
+     {
+      "id": "c4",
+      "text": "closely",
+      "whyWrong": "副詞，意思是「密切地」，不能當 is 的補語"
+     }
+    ],
+    "answerId": "c3",
+    "explanation": "Of the three hotels 表示在三者之中比較，前面又有 the，所以用最高級 closest。",
+    "tags": [
+     "比較級"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p5-0049",
+  "part": 5,
+  "topic": "office",
+  "level": 1,
+  "questions": [
+   {
+    "id": "p5-0049",
+    "prompt": "The meeting was moved to a larger room because there were not enough ____.",
+    "choices": [
+     {
+      "id": "c1",
+      "text": "weeks",
+      "whyWrong": "「星期」，與房間大小無關"
+     },
+     {
+      "id": "c2",
+      "text": "reasons",
+      "whyWrong": "「理由」，與房間大小無關"
+     },
+     {
+      "id": "c3",
+      "text": "seats"
+     },
+     {
+      "id": "c4",
+      "text": "prices",
+      "whyWrong": "「價格」，與換到較大房間無關"
+     }
+    ],
+    "answerId": "c3",
+    "explanation": "換到較大的房間，是因為「座位」不夠，用 seats。",
+    "tags": [
+     "字義辨析"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p5-0050",
+  "part": 5,
+  "topic": "purchasing",
+  "level": 2,
+  "questions": [
+   {
+    "id": "p5-0050",
+    "prompt": "The customer requested a full ____ because the jacket arrived with a broken zipper.",
+    "choices": [
+     {
+      "id": "c1",
+      "text": "budget",
+      "whyWrong": "「預算」，顧客不會因瑕疵品要求預算"
+     },
+     {
+      "id": "c2",
+      "text": "salary",
+      "whyWrong": "「薪水」，是雇主付給員工的"
+     },
+     {
+      "id": "c3",
+      "text": "refund"
+     },
+     {
+      "id": "c4",
+      "text": "income",
+      "whyWrong": "「收入」，與退貨無關"
+     }
+    ],
+    "answerId": "c3",
+    "explanation": "收到瑕疵品時可以要求「全額退款」，用 full refund。",
+    "tags": [
+     "字義辨析"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p5-0051",
+  "part": 5,
+  "topic": "dining",
+  "level": 2,
+  "questions": [
+   {
+    "id": "p5-0051",
+    "prompt": "The café uses only fresh ____ from nearby farms in its salads.",
+    "choices": [
+     {
+      "id": "c1",
+      "text": "recipes",
+      "whyWrong": "「食譜」，是作法說明，不是來自農場的材料"
+     },
+     {
+      "id": "c2",
+      "text": "instruments",
+      "whyWrong": "「儀器；樂器」，不會放進沙拉"
+     },
+     {
+      "id": "c3",
+      "text": "ingredients"
+     },
+     {
+      "id": "c4",
+      "text": "employees",
+      "whyWrong": "「員工」，與沙拉的內容無關"
+     }
+    ],
+    "answerId": "c3",
+    "explanation": "沙拉使用來自附近農場的新鮮「食材」，用 ingredients。",
+    "tags": [
+     "字義辨析"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p5-0052",
+  "part": 5,
+  "topic": "travel",
+  "level": 1,
+  "questions": [
+   {
+    "id": "p5-0052",
+    "prompt": "Passengers must show their boarding ____ at the gate.",
+    "choices": [
+     {
+      "id": "c1",
+      "text": "bills",
+      "whyWrong": "「帳單」，不能與 boarding 構成登機證件"
+     },
+     {
+      "id": "c2",
+      "text": "rules",
+      "whyWrong": "「規則」，不是可在登機門出示的證件"
+     },
+     {
+      "id": "c3",
+      "text": "rooms",
+      "whyWrong": "boarding room 不是登機時出示的東西"
+     },
+     {
+      "id": "c4",
+      "text": "passes"
+     }
+    ],
+    "answerId": "c4",
+    "explanation": "boarding pass 是「登機證」，乘客在登機門必須出示。",
+    "tags": [
+     "字義辨析"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p5-0053",
+  "part": 5,
+  "topic": "housing",
+  "level": 3,
+  "questions": [
+   {
+    "id": "p5-0053",
+    "prompt": "Because the elevator is under repair, residents are advised to use the stairs ____.",
+    "choices": [
+     {
+      "id": "c1",
+      "text": "unanimously",
+      "whyWrong": "「一致同意地」，用來形容投票或決定"
+     },
+     {
+      "id": "c2",
+      "text": "formerly",
+      "whyWrong": "「以前」，與目前維修中的情況不符"
+     },
+     {
+      "id": "c3",
+      "text": "fluently",
+      "whyWrong": "「流利地」，用來形容說語言"
+     },
+     {
+      "id": "c4",
+      "text": "temporarily"
+     }
+    ],
+    "answerId": "c4",
+    "explanation": "電梯維修只是一段時間，所以住戶「暫時」走樓梯，用 temporarily。",
+    "tags": [
+     "字義辨析"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p5-0054",
+  "part": 5,
+  "topic": "technology",
+  "level": 2,
+  "questions": [
+   {
+    "id": "p5-0054",
+    "prompt": "The technician will ____ the new security software on all office computers.",
+    "choices": [
+     {
+      "id": "c1",
+      "text": "install"
+     },
+     {
+      "id": "c2",
+      "text": "invite",
+      "whyWrong": "「邀請」，受詞是人"
+     },
+     {
+      "id": "c3",
+      "text": "recruit",
+      "whyWrong": "「招募」，受詞是人"
+     },
+     {
+      "id": "c4",
+      "text": "translate",
+      "whyWrong": "「翻譯」，不與 on all office computers 搭配"
+     }
+    ],
+    "answerId": "c1",
+    "explanation": "在電腦上「安裝」軟體用 install software on。",
+    "tags": [
+     "字義辨析"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p5-0055",
+  "part": 5,
+  "topic": "events",
+  "level": 2,
+  "questions": [
+   {
+    "id": "p5-0055",
+    "prompt": "Due to limited space, ____ for the workshop will close once 40 people have signed up.",
+    "choices": [
+     {
+      "id": "c1",
+      "text": "temperature",
+      "whyWrong": "「溫度」，與報名人數無關"
+     },
+     {
+      "id": "c2",
+      "text": "decoration",
+      "whyWrong": "「裝飾」，與報名人數額滿無關"
+     },
+     {
+      "id": "c3",
+      "text": "registration"
+     },
+     {
+      "id": "c4",
+      "text": "transportation",
+      "whyWrong": "「交通運輸」，與報名人數額滿無關"
+     }
+    ],
+    "answerId": "c3",
+    "explanation": "滿 40 人報名後就截止，所以截止的是「報名」，用 registration。",
+    "tags": [
+     "字義辨析"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p5-0056",
+  "part": 5,
+  "topic": "office",
+  "level": 2,
+  "questions": [
+   {
+    "id": "p5-0056",
+    "prompt": "The team worked late in order to ____ the deadline for the project.",
+    "choices": [
+     {
+      "id": "c1",
+      "text": "meet"
+     },
+     {
+      "id": "c2",
+      "text": "touch",
+      "whyWrong": "「觸碰」，不與 deadline 搭配"
+     },
+     {
+      "id": "c3",
+      "text": "arrive",
+      "whyWrong": "不及物動詞，不能直接接 the deadline"
+     },
+     {
+      "id": "c4",
+      "text": "catch",
+      "whyWrong": "可搭配 a bus 或 a cold，不與 deadline 搭配"
+     }
+    ],
+    "answerId": "c1",
+    "explanation": "meet a deadline 是固定搭配，表示「趕上期限」。",
+    "tags": [
+     "搭配詞"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p5-0057",
+  "part": 5,
+  "topic": "finance",
+  "level": 1,
+  "questions": [
+   {
+    "id": "p5-0057",
+    "prompt": "Customers can ____ a savings account at any branch in ten minutes.",
+    "choices": [
+     {
+      "id": "c1",
+      "text": "begin",
+      "whyWrong": "意思是「開始」，但不與 account 搭配表示開戶"
+     },
+     {
+      "id": "c2",
+      "text": "build",
+      "whyWrong": "「建造」，不與 savings account 搭配表示開戶"
+     },
+     {
+      "id": "c3",
+      "text": "open"
+     },
+     {
+      "id": "c4",
+      "text": "turn",
+      "whyWrong": "不與 account 搭配，turn an account 沒有開戶的意思"
+     }
+    ],
+    "answerId": "c3",
+    "explanation": "open an account 是「開戶」的固定搭配。",
+    "tags": [
+     "搭配詞"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p5-0058",
+  "part": 5,
+  "topic": "marketing",
+  "level": 1,
+  "questions": [
+   {
+    "id": "p5-0058",
+    "prompt": "All winter clothing is ____ sale until the end of February.",
+    "choices": [
+     {
+      "id": "c1",
+      "text": "to",
+      "whyWrong": "不與 sale 構成慣用語"
+     },
+     {
+      "id": "c2",
+      "text": "on"
+     },
+     {
+      "id": "c3",
+      "text": "with",
+      "whyWrong": "不與 sale 構成慣用語"
+     },
+     {
+      "id": "c4",
+      "text": "in",
+      "whyWrong": "不與 sale 構成「特價中」的說法"
+     }
+    ],
+    "answerId": "c2",
+    "explanation": "on sale 是固定片語，表示「特價中」或「販售中」。",
+    "tags": [
+     "搭配詞"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p5-0059",
+  "part": 5,
+  "topic": "health",
+  "level": 2,
+  "questions": [
+   {
+    "id": "p5-0059",
+    "prompt": "Regular exercise plays an important ____ in preventing heart disease.",
+    "choices": [
+     {
+      "id": "c1",
+      "text": "work",
+      "whyWrong": "不可數名詞，不能與 an 連用，也不與 play 搭配"
+     },
+     {
+      "id": "c2",
+      "text": "role"
+     },
+     {
+      "id": "c3",
+      "text": "job",
+      "whyWrong": "「工作」，搭配動詞是 do"
+     },
+     {
+      "id": "c4",
+      "text": "duty",
+      "whyWrong": "「職責」，搭配動詞是 perform 或 do"
+     }
+    ],
+    "answerId": "c2",
+    "explanation": "play a role in 是固定搭配，表示「在…中扮演角色、發揮作用」。",
+    "tags": [
+     "搭配詞"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p5-0060",
+  "part": 5,
+  "topic": "manufacturing",
+  "level": 3,
+  "questions": [
+   {
+    "id": "p5-0060",
+    "prompt": "The factory manager is ____ of the need to replace the aging equipment.",
+    "choices": [
+     {
+      "id": "c1",
+      "text": "familiar",
+      "whyWrong": "「熟悉的」，搭配介系詞 with"
+     },
+     {
+      "id": "c2",
+      "text": "concerned",
+      "whyWrong": "「擔心的」，搭配 about 或 with"
+     },
+     {
+      "id": "c3",
+      "text": "responsible",
+      "whyWrong": "「負責的」，搭配介系詞 for"
+     },
+     {
+      "id": "c4",
+      "text": "aware"
+     }
+    ],
+    "answerId": "c4",
+    "explanation": "be aware of 是固定搭配，表示「知道、意識到」。其他形容詞搭配的介系詞都不是 of。",
+    "tags": [
+     "搭配詞"
+    ]
+   }
+  ]
+ }
+]

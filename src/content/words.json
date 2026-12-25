@@ -1,0 +1,2101 @@
+[
+ {
+  "id": "w-0001",
+  "word": "available",
+  "pos": "adj.",
+  "zh": "有空的；可取得的",
+  "example": "Ms. Lin is available for a call after two o'clock.",
+  "exampleZh": "林女士兩點後有空通話。",
+  "collocations": [
+   "be available for",
+   "readily available"
+  ],
+  "topic": "office",
+  "level": 1
+ },
+ {
+  "id": "w-0002",
+  "word": "schedule",
+  "pos": "n.",
+  "zh": "行程表；時程",
+  "example": "The construction project is two weeks ahead of schedule.",
+  "exampleZh": "這項工程比預定時程提早兩週。",
+  "collocations": [
+   "on schedule",
+   "ahead of schedule",
+   "behind schedule"
+  ],
+  "topic": "office",
+  "level": 1
+ },
+ {
+  "id": "w-0003",
+  "word": "deadline",
+  "pos": "n.",
+  "zh": "截止期限",
+  "example": "We extended the deadline to Friday to allow for final edits.",
+  "exampleZh": "我們把截止期限延到週五，以便做最後修改。",
+  "collocations": [
+   "meet a deadline",
+   "extend a deadline"
+  ],
+  "topic": "office",
+  "level": 1
+ },
+ {
+  "id": "w-0004",
+  "word": "attend",
+  "pos": "v.",
+  "zh": "出席；參加",
+  "example": "All supervisors must attend the safety workshop.",
+  "exampleZh": "所有主管都必須參加安全研習。",
+  "collocations": [
+   "attend a meeting",
+   "attend a conference"
+  ],
+  "topic": "events",
+  "level": 1
+ },
+ {
+  "id": "w-0005",
+  "word": "department",
+  "pos": "n.",
+  "zh": "部門",
+  "example": "Please forward the invoice to the accounting department.",
+  "exampleZh": "請把請款單轉交會計部門。",
+  "collocations": [
+   "sales department",
+   "department head"
+  ],
+  "topic": "office",
+  "level": 1
+ },
+ {
+  "id": "w-0006",
+  "word": "hire",
+  "pos": "v.",
+  "zh": "僱用",
+  "example": "The hotel plans to hire twenty seasonal workers.",
+  "exampleZh": "飯店計畫僱用二十名季節性員工。",
+  "collocations": [
+   "hire staff",
+   "newly hired"
+  ],
+  "topic": "hr",
+  "level": 1
+ },
+ {
+  "id": "w-0007",
+  "word": "receipt",
+  "pos": "n.",
+  "zh": "收據",
+  "example": "Keep your receipt in case you need to return the item.",
+  "exampleZh": "請保留收據，以備退貨之需。",
+  "collocations": [
+   "original receipt",
+   "upon receipt of"
+  ],
+  "topic": "purchasing",
+  "level": 1
+ },
+ {
+  "id": "w-0008",
+  "word": "delay",
+  "pos": "v.",
+  "zh": "延誤；使延遲",
+  "example": "Heavy snow delayed the delivery by two days.",
+  "exampleZh": "大雪使送貨延誤了兩天。",
+  "collocations": [
+   "be delayed by",
+   "delay a flight"
+  ],
+  "topic": "travel",
+  "level": 1
+ },
+ {
+  "id": "w-0009",
+  "word": "discount",
+  "pos": "n.",
+  "zh": "折扣",
+  "example": "Members receive a ten percent discount on all books.",
+  "exampleZh": "會員購買所有書籍享九折優惠。",
+  "collocations": [
+   "offer a discount",
+   "at a discount"
+  ],
+  "topic": "marketing",
+  "level": 1
+ },
+ {
+  "id": "w-0010",
+  "word": "reimburse",
+  "pos": "v.",
+  "zh": "償還（代墊費用）；報銷",
+  "example": "The company will reimburse you for your travel expenses.",
+  "exampleZh": "公司會報銷你的差旅費。",
+  "collocations": [
+   "reimburse someone for",
+   "be fully reimbursed"
+  ],
+  "topic": "finance",
+  "level": 2
+ },
+ {
+  "id": "w-0011",
+  "word": "candidate",
+  "pos": "n.",
+  "zh": "應徵者；候選人",
+  "example": "Three candidates were invited for a second interview.",
+  "exampleZh": "三位應徵者受邀參加第二次面試。",
+  "collocations": [
+   "qualified candidate",
+   "job candidate"
+  ],
+  "topic": "hr",
+  "level": 2
+ },
+ {
+  "id": "w-0012",
+  "word": "submit",
+  "pos": "v.",
+  "zh": "提交",
+  "example": "Please submit your time sheet by noon on Thursday.",
+  "exampleZh": "請在週四中午前提交工時表。",
+  "collocations": [
+   "submit a report",
+   "submit an application"
+  ],
+  "topic": "office",
+  "level": 2
+ },
+ {
+  "id": "w-0013",
+  "word": "policy",
+  "pos": "n.",
+  "zh": "政策；規定",
+  "example": "Under our return policy, opened items cannot be exchanged.",
+  "exampleZh": "依照退貨規定，已拆封的商品不能更換。",
+  "collocations": [
+   "company policy",
+   "return policy"
+  ],
+  "topic": "office",
+  "level": 2
+ },
+ {
+  "id": "w-0014",
+  "word": "estimate",
+  "pos": "n.",
+  "zh": "估價；估計",
+  "example": "The contractor gave us a written estimate for the repairs.",
+  "exampleZh": "承包商給了我們一份書面維修估價。",
+  "collocations": [
+   "cost estimate",
+   "rough estimate"
+  ],
+  "topic": "finance",
+  "level": 2
+ },
+ {
+  "id": "w-0015",
+  "word": "inventory",
+  "pos": "n.",
+  "zh": "庫存；存貨清單",
+  "example": "The warehouse staff checks the inventory every Monday.",
+  "exampleZh": "倉庫人員每週一盤點庫存。",
+  "collocations": [
+   "take inventory",
+   "inventory control"
+  ],
+  "topic": "manufacturing",
+  "level": 2
+ },
+ {
+  "id": "w-0016",
+  "word": "renew",
+  "pos": "v.",
+  "zh": "續約；更新",
+  "example": "You can renew your subscription online.",
+  "exampleZh": "您可以在線上續訂。",
+  "collocations": [
+   "renew a contract",
+   "renew a license"
+  ],
+  "topic": "purchasing",
+  "level": 2
+ },
+ {
+  "id": "w-0017",
+  "word": "venue",
+  "pos": "n.",
+  "zh": "場地",
+  "example": "The committee is looking for a larger venue for the banquet.",
+  "exampleZh": "委員會正在為晚宴尋找更大的場地。",
+  "collocations": [
+   "conference venue",
+   "book a venue"
+  ],
+  "topic": "events",
+  "level": 2
+ },
+ {
+  "id": "w-0018",
+  "word": "itinerary",
+  "pos": "n.",
+  "zh": "旅程表；行程",
+  "example": "A copy of your itinerary will be sent by e-mail.",
+  "exampleZh": "您的行程表副本會以電子郵件寄出。",
+  "collocations": [
+   "travel itinerary",
+   "detailed itinerary"
+  ],
+  "topic": "travel",
+  "level": 2
+ },
+ {
+  "id": "w-0019",
+  "word": "shipment",
+  "pos": "n.",
+  "zh": "貨運；一批貨",
+  "example": "The shipment of office chairs arrived this morning.",
+  "exampleZh": "那批辦公椅今天早上送達。",
+  "collocations": [
+   "track a shipment",
+   "receive a shipment"
+  ],
+  "topic": "purchasing",
+  "level": 2
+ },
+ {
+  "id": "w-0020",
+  "word": "resume",
+  "pos": "v.",
+  "zh": "重新開始；恢復",
+  "example": "Train service will resume once the tracks are cleared.",
+  "exampleZh": "軌道清理完畢後，列車將恢復行駛。",
+  "collocations": [
+   "resume work",
+   "resume operations"
+  ],
+  "topic": "travel",
+  "level": 2
+ },
+ {
+  "id": "w-0021",
+  "word": "warranty",
+  "pos": "n.",
+  "zh": "保固",
+  "example": "The printer comes with a two-year warranty.",
+  "exampleZh": "這台印表機附兩年保固。",
+  "collocations": [
+   "under warranty",
+   "extended warranty"
+  ],
+  "topic": "technology",
+  "level": 2
+ },
+ {
+  "id": "w-0022",
+  "word": "tenant",
+  "pos": "n.",
+  "zh": "承租人；房客",
+  "example": "Tenants must give thirty days' notice before moving out.",
+  "exampleZh": "房客搬走前必須提前三十天通知。",
+  "collocations": [
+   "current tenant",
+   "prospective tenant"
+  ],
+  "topic": "housing",
+  "level": 2
+ },
+ {
+  "id": "w-0023",
+  "word": "prescription",
+  "pos": "n.",
+  "zh": "處方（箋）",
+  "example": "The pharmacy can fill your prescription in ten minutes.",
+  "exampleZh": "藥局十分鐘內就能幫您配好處方藥。",
+  "collocations": [
+   "fill a prescription",
+   "prescription medicine"
+  ],
+  "topic": "health",
+  "level": 2
+ },
+ {
+  "id": "w-0024",
+  "word": "appliance",
+  "pos": "n.",
+  "zh": "家電用品",
+  "example": "The apartment includes all major kitchen appliances.",
+  "exampleZh": "這間公寓附有所有主要廚房家電。",
+  "collocations": [
+   "kitchen appliance",
+   "household appliance"
+  ],
+  "topic": "housing",
+  "level": 2
+ },
+ {
+  "id": "w-0025",
+  "word": "complimentary",
+  "pos": "adj.",
+  "zh": "免費贈送的",
+  "example": "Guests may enjoy a complimentary breakfast in the lobby.",
+  "exampleZh": "住客可在大廳享用免費早餐。",
+  "collocations": [
+   "complimentary breakfast",
+   "complimentary ticket"
+  ],
+  "topic": "dining",
+  "level": 3
+ },
+ {
+  "id": "w-0026",
+  "word": "discrepancy",
+  "pos": "n.",
+  "zh": "（數字等的）不一致；出入",
+  "example": "The auditor found a discrepancy between the two reports.",
+  "exampleZh": "稽核人員發現兩份報告之間有出入。",
+  "collocations": [
+   "discrepancy between",
+   "account for a discrepancy"
+  ],
+  "topic": "finance",
+  "level": 3
+ },
+ {
+  "id": "w-0027",
+  "word": "expedite",
+  "pos": "v.",
+  "zh": "加速處理",
+  "example": "We can expedite your order for an additional fee.",
+  "exampleZh": "支付額外費用後，我們可以加速處理您的訂單。",
+  "collocations": [
+   "expedite a shipment",
+   "expedite the process"
+  ],
+  "topic": "purchasing",
+  "level": 3
+ },
+ {
+  "id": "w-0028",
+  "word": "tentative",
+  "pos": "adj.",
+  "zh": "暫定的",
+  "example": "We have set a tentative date for the product launch.",
+  "exampleZh": "我們為產品上市訂了暫定日期。",
+  "collocations": [
+   "tentative schedule",
+   "tentative agreement"
+  ],
+  "topic": "events",
+  "level": 3
+ },
+ {
+  "id": "w-0029",
+  "word": "compliance",
+  "pos": "n.",
+  "zh": "遵守；合規",
+  "example": "All equipment must be in compliance with safety standards.",
+  "exampleZh": "所有設備都必須符合安全標準。",
+  "collocations": [
+   "in compliance with",
+   "ensure compliance"
+  ],
+  "topic": "manufacturing",
+  "level": 3
+ },
+ {
+  "id": "w-0030",
+  "word": "lucrative",
+  "pos": "adj.",
+  "zh": "獲利豐厚的",
+  "example": "The firm signed a lucrative contract with a hotel chain.",
+  "exampleZh": "該公司與一家連鎖飯店簽下獲利豐厚的合約。",
+  "collocations": [
+   "lucrative contract",
+   "lucrative market"
+  ],
+  "topic": "finance",
+  "level": 3
+ },
+ {
+  "id": "w-0031",
+  "word": "customer",
+  "pos": "n.",
+  "zh": "顧客",
+  "example": "Our customers often ask about same-day delivery.",
+  "exampleZh": "我們的顧客常詢問當日送達服務。",
+  "collocations": [
+   "regular customer",
+   "customer service"
+  ],
+  "topic": "marketing",
+  "level": 1
+ },
+ {
+  "id": "w-0032",
+  "word": "repair",
+  "pos": "v.",
+  "zh": "修理",
+  "example": "A technician will repair the copier this afternoon.",
+  "exampleZh": "技術人員今天下午會來修影印機。",
+  "collocations": [
+   "repair equipment",
+   "be under repair"
+  ],
+  "topic": "technology",
+  "level": 1
+ },
+ {
+  "id": "w-0033",
+  "word": "order",
+  "pos": "n.",
+  "zh": "訂單；訂購",
+  "example": "Your order will be shipped within two business days.",
+  "exampleZh": "您的訂單將在兩個工作天內出貨。",
+  "collocations": [
+   "place an order",
+   "cancel an order"
+  ],
+  "topic": "purchasing",
+  "level": 1
+ },
+ {
+  "id": "w-0034",
+  "word": "training",
+  "pos": "n.",
+  "zh": "訓練",
+  "example": "New employees receive one week of training.",
+  "exampleZh": "新進員工會接受一週的訓練。",
+  "collocations": [
+   "training session",
+   "on-the-job training"
+  ],
+  "topic": "hr",
+  "level": 1
+ },
+ {
+  "id": "w-0035",
+  "word": "increase",
+  "pos": "v.",
+  "zh": "增加",
+  "example": "The bakery increased its prices by five percent.",
+  "exampleZh": "這家麵包店把價格調漲了百分之五。",
+  "collocations": [
+   "increase sales",
+   "increase by"
+  ],
+  "topic": "finance",
+  "level": 1
+ },
+ {
+  "id": "w-0036",
+  "word": "arrive",
+  "pos": "v.",
+  "zh": "抵達",
+  "example": "The visitors will arrive at the factory at nine.",
+  "exampleZh": "訪客將在九點抵達工廠。",
+  "collocations": [
+   "arrive at",
+   "arrive on time"
+  ],
+  "topic": "travel",
+  "level": 1
+ },
+ {
+  "id": "w-0037",
+  "word": "offer",
+  "pos": "v.",
+  "zh": "提供",
+  "example": "The gym offers free classes to new members.",
+  "exampleZh": "健身房為新會員提供免費課程。",
+  "collocations": [
+   "offer a service",
+   "offer a position"
+  ],
+  "topic": "marketing",
+  "level": 1
+ },
+ {
+  "id": "w-0038",
+  "word": "equipment",
+  "pos": "n.",
+  "zh": "設備",
+  "example": "The laboratory purchased new testing equipment.",
+  "exampleZh": "實驗室採購了新的檢測設備。",
+  "collocations": [
+   "office equipment",
+   "install equipment"
+  ],
+  "topic": "manufacturing",
+  "level": 1
+ },
+ {
+  "id": "w-0039",
+  "word": "require",
+  "pos": "v.",
+  "zh": "需要；要求",
+  "example": "This position requires at least three years of experience.",
+  "exampleZh": "這個職位至少需要三年經驗。",
+  "collocations": [
+   "be required to",
+   "require approval"
+  ],
+  "topic": "hr",
+  "level": 1
+ },
+ {
+  "id": "w-0040",
+  "word": "approve",
+  "pos": "v.",
+  "zh": "核准",
+  "example": "The director approved the budget for next year.",
+  "exampleZh": "主任核准了明年的預算。",
+  "collocations": [
+   "approve a request",
+   "approve a budget"
+  ],
+  "topic": "finance",
+  "level": 2
+ },
+ {
+  "id": "w-0041",
+  "word": "applicant",
+  "pos": "n.",
+  "zh": "申請人；應徵者",
+  "example": "Applicants should bring two letters of reference.",
+  "exampleZh": "應徵者應攜帶兩封推薦信。",
+  "collocations": [
+   "job applicant",
+   "successful applicant"
+  ],
+  "topic": "hr",
+  "level": 2
+ },
+ {
+  "id": "w-0042",
+  "word": "launch",
+  "pos": "v.",
+  "zh": "推出；上市",
+  "example": "The company will launch its new tablet in October.",
+  "exampleZh": "公司將於十月推出新款平板電腦。",
+  "collocations": [
+   "launch a product",
+   "launch a campaign"
+  ],
+  "topic": "marketing",
+  "level": 2
+ },
+ {
+  "id": "w-0043",
+  "word": "postpone",
+  "pos": "v.",
+  "zh": "延後",
+  "example": "The outdoor concert was postponed because of rain.",
+  "exampleZh": "戶外音樂會因雨延後。",
+  "collocations": [
+   "postpone a meeting",
+   "be postponed until"
+  ],
+  "topic": "events",
+  "level": 2
+ },
+ {
+  "id": "w-0044",
+  "word": "invoice",
+  "pos": "n.",
+  "zh": "請款單；發票",
+  "example": "Payment is due within thirty days of the invoice date.",
+  "exampleZh": "款項須在請款單日期起三十天內付清。",
+  "collocations": [
+   "send an invoice",
+   "unpaid invoice"
+  ],
+  "topic": "finance",
+  "level": 2
+ },
+ {
+  "id": "w-0045",
+  "word": "colleague",
+  "pos": "n.",
+  "zh": "同事",
+  "example": "I asked a colleague to review my presentation.",
+  "exampleZh": "我請一位同事看過我的簡報。",
+  "collocations": [
+   "former colleague",
+   "work with colleagues"
+  ],
+  "topic": "office",
+  "level": 2
+ },
+ {
+  "id": "w-0046",
+  "word": "reservation",
+  "pos": "n.",
+  "zh": "預約；訂位",
+  "example": "I would like to confirm my dinner reservation for six.",
+  "exampleZh": "我想確認六人晚餐的訂位。",
+  "collocations": [
+   "make a reservation",
+   "confirm a reservation"
+  ],
+  "topic": "dining",
+  "level": 2
+ },
+ {
+  "id": "w-0047",
+  "word": "refund",
+  "pos": "n.",
+  "zh": "退款",
+  "example": "Customers may request a full refund within fourteen days.",
+  "exampleZh": "顧客可在十四天內要求全額退款。",
+  "collocations": [
+   "full refund",
+   "issue a refund"
+  ],
+  "topic": "purchasing",
+  "level": 2
+ },
+ {
+  "id": "w-0048",
+  "word": "supplier",
+  "pos": "n.",
+  "zh": "供應商",
+  "example": "We switched to a local supplier to reduce shipping costs.",
+  "exampleZh": "我們改用本地供應商，以降低運費。",
+  "collocations": [
+   "reliable supplier",
+   "main supplier"
+  ],
+  "topic": "purchasing",
+  "level": 2
+ },
+ {
+  "id": "w-0049",
+  "word": "maintenance",
+  "pos": "n.",
+  "zh": "維護；保養",
+  "example": "The elevator is closed for routine maintenance.",
+  "exampleZh": "電梯因例行保養暫停使用。",
+  "collocations": [
+   "routine maintenance",
+   "maintenance crew"
+  ],
+  "topic": "housing",
+  "level": 2
+ },
+ {
+  "id": "w-0050",
+  "word": "promote",
+  "pos": "v.",
+  "zh": "升遷；宣傳",
+  "example": "Mr. Osei was promoted to regional manager last month.",
+  "exampleZh": "Osei 先生上個月升為區域經理。",
+  "collocations": [
+   "be promoted to",
+   "promote a product"
+  ],
+  "topic": "hr",
+  "level": 2
+ },
+ {
+  "id": "w-0051",
+  "word": "revenue",
+  "pos": "n.",
+  "zh": "營收",
+  "example": "Online sales account for half of the store's revenue.",
+  "exampleZh": "線上銷售占該店營收的一半。",
+  "collocations": [
+   "annual revenue",
+   "generate revenue"
+  ],
+  "topic": "finance",
+  "level": 2
+ },
+ {
+  "id": "w-0052",
+  "word": "assembly",
+  "pos": "n.",
+  "zh": "組裝；裝配",
+  "example": "The shelves are easy to put together, with no tools needed for assembly.",
+  "exampleZh": "這些架子很容易裝好，組裝時不需要工具。",
+  "collocations": [
+   "assembly line",
+   "assembly instructions"
+  ],
+  "topic": "manufacturing",
+  "level": 2
+ },
+ {
+  "id": "w-0053",
+  "word": "ingredient",
+  "pos": "n.",
+  "zh": "食材；成分",
+  "example": "The chef uses only fresh, local ingredients.",
+  "exampleZh": "主廚只使用新鮮的在地食材。",
+  "collocations": [
+   "fresh ingredients",
+   "main ingredient"
+  ],
+  "topic": "dining",
+  "level": 2
+ },
+ {
+  "id": "w-0054",
+  "word": "install",
+  "pos": "v.",
+  "zh": "安裝",
+  "example": "Please restart your computer after you install the software.",
+  "exampleZh": "安裝軟體後請重新啟動電腦。",
+  "collocations": [
+   "install software",
+   "install a system"
+  ],
+  "topic": "technology",
+  "level": 2
+ },
+ {
+  "id": "w-0055",
+  "word": "accommodate",
+  "pos": "v.",
+  "zh": "容納；配合（需求）",
+  "example": "The banquet hall can accommodate up to 300 guests.",
+  "exampleZh": "宴會廳最多可容納 300 位賓客。",
+  "collocations": [
+   "accommodate guests",
+   "accommodate a request"
+  ],
+  "topic": "events",
+  "level": 3
+ },
+ {
+  "id": "w-0056",
+  "word": "preliminary",
+  "pos": "adj.",
+  "zh": "初步的",
+  "example": "Preliminary results show that customers prefer the new design.",
+  "exampleZh": "初步結果顯示顧客偏好新設計。",
+  "collocations": [
+   "preliminary results",
+   "preliminary meeting"
+  ],
+  "topic": "marketing",
+  "level": 3
+ },
+ {
+  "id": "w-0057",
+  "word": "reluctant",
+  "pos": "adj.",
+  "zh": "不情願的；猶豫的",
+  "example": "Many small firms are reluctant to change suppliers.",
+  "exampleZh": "許多小公司不太願意更換供應商。",
+  "collocations": [
+   "be reluctant to"
+  ],
+  "topic": "purchasing",
+  "level": 3
+ },
+ {
+  "id": "w-0058",
+  "word": "adjacent",
+  "pos": "adj.",
+  "zh": "相鄰的",
+  "example": "The parking garage is adjacent to the main building.",
+  "exampleZh": "停車場緊鄰主樓。",
+  "collocations": [
+   "adjacent to",
+   "adjacent building"
+  ],
+  "topic": "housing",
+  "level": 3
+ },
+ {
+  "id": "w-0059",
+  "word": "outstanding",
+  "pos": "adj.",
+  "zh": "傑出的；未付清的",
+  "example": "Please pay the outstanding balance by the end of the month.",
+  "exampleZh": "請在月底前付清未繳餘額。",
+  "collocations": [
+   "outstanding balance",
+   "outstanding performance"
+  ],
+  "topic": "finance",
+  "level": 3
+ },
+ {
+  "id": "w-0060",
+  "word": "streamline",
+  "pos": "v.",
+  "zh": "使（流程）更有效率",
+  "example": "The new software will streamline the hiring process.",
+  "exampleZh": "新軟體會讓招聘流程更有效率。",
+  "collocations": [
+   "streamline operations",
+   "streamline a process"
+  ],
+  "topic": "technology",
+  "level": 3
+ },
+ {
+  "id": "w-0061",
+  "word": "employee",
+  "pos": "n.",
+  "zh": "員工",
+  "example": "Every employee must wear an identification badge.",
+  "exampleZh": "每位員工都必須佩戴識別證。",
+  "collocations": [
+   "full-time employee",
+   "employee handbook"
+  ],
+  "topic": "hr",
+  "level": 1
+ },
+ {
+  "id": "w-0062",
+  "word": "budget",
+  "pos": "n.",
+  "zh": "預算",
+  "example": "The marketing team stayed within its budget this quarter.",
+  "exampleZh": "行銷團隊本季沒有超出預算。",
+  "collocations": [
+   "within budget",
+   "annual budget"
+  ],
+  "topic": "finance",
+  "level": 1
+ },
+ {
+  "id": "w-0063",
+  "word": "replace",
+  "pos": "v.",
+  "zh": "更換；取代",
+  "example": "We need to replace the light bulbs in the hallway.",
+  "exampleZh": "我們需要更換走廊的燈泡。",
+  "collocations": [
+   "replace A with B",
+   "replace a part"
+  ],
+  "topic": "housing",
+  "level": 1
+ },
+ {
+  "id": "w-0064",
+  "word": "appointment",
+  "pos": "n.",
+  "zh": "（與醫師等的）預約；約診",
+  "example": "I have a dental appointment on Tuesday morning.",
+  "exampleZh": "我週二早上要看牙醫。",
+  "collocations": [
+   "make an appointment",
+   "cancel an appointment"
+  ],
+  "topic": "health",
+  "level": 1
+ },
+ {
+  "id": "w-0065",
+  "word": "advertise",
+  "pos": "v.",
+  "zh": "登廣告；宣傳",
+  "example": "The restaurant advertises its lunch specials online.",
+  "exampleZh": "這家餐廳在網路上宣傳午餐特餐。",
+  "collocations": [
+   "advertise a position",
+   "advertise online"
+  ],
+  "topic": "marketing",
+  "level": 1
+ },
+ {
+  "id": "w-0066",
+  "word": "passenger",
+  "pos": "n.",
+  "zh": "乘客",
+  "example": "Passengers should be at the gate thirty minutes before departure.",
+  "exampleZh": "乘客應在起飛前三十分鐘抵達登機門。",
+  "collocations": [
+   "passenger seat",
+   "airline passenger"
+  ],
+  "topic": "travel",
+  "level": 1
+ },
+ {
+  "id": "w-0067",
+  "word": "meal",
+  "pos": "n.",
+  "zh": "一餐；餐點",
+  "example": "The conference fee includes two meals a day.",
+  "exampleZh": "會議費用包含每天兩餐。",
+  "collocations": [
+   "serve a meal",
+   "light meal"
+  ],
+  "topic": "dining",
+  "level": 1
+ },
+ {
+  "id": "w-0068",
+  "word": "account",
+  "pos": "n.",
+  "zh": "帳戶",
+  "example": "You can check your account balance on our app.",
+  "exampleZh": "您可以在我們的 App 查詢帳戶餘額。",
+  "collocations": [
+   "open an account",
+   "bank account"
+  ],
+  "topic": "finance",
+  "level": 1
+ },
+ {
+  "id": "w-0069",
+  "word": "improve",
+  "pos": "v.",
+  "zh": "改善",
+  "example": "The new lighting has improved safety in the parking lot.",
+  "exampleZh": "新的照明改善了停車場的安全。",
+  "collocations": [
+   "improve quality",
+   "improve efficiency"
+  ],
+  "topic": "manufacturing",
+  "level": 1
+ },
+ {
+  "id": "w-0070",
+  "word": "confirm",
+  "pos": "v.",
+  "zh": "確認",
+  "example": "Please confirm your attendance by replying to this e-mail.",
+  "exampleZh": "請回覆此郵件以確認出席。",
+  "collocations": [
+   "confirm an order",
+   "confirm that"
+  ],
+  "topic": "events",
+  "level": 2
+ },
+ {
+  "id": "w-0071",
+  "word": "contract",
+  "pos": "n.",
+  "zh": "合約",
+  "example": "Both companies signed the contract on Monday.",
+  "exampleZh": "兩家公司在週一簽了合約。",
+  "collocations": [
+   "sign a contract",
+   "terms of a contract"
+  ],
+  "topic": "purchasing",
+  "level": 2
+ },
+ {
+  "id": "w-0072",
+  "word": "expense",
+  "pos": "n.",
+  "zh": "費用；支出",
+  "example": "Travel expenses must be approved in advance.",
+  "exampleZh": "差旅費必須事先核准。",
+  "collocations": [
+   "travel expenses",
+   "operating expenses"
+  ],
+  "topic": "finance",
+  "level": 2
+ },
+ {
+  "id": "w-0073",
+  "word": "feedback",
+  "pos": "n.",
+  "zh": "意見回饋",
+  "example": "We welcome feedback from all of our guests.",
+  "exampleZh": "我們歡迎所有賓客提供意見。",
+  "collocations": [
+   "positive feedback",
+   "provide feedback"
+  ],
+  "topic": "marketing",
+  "level": 2
+ },
+ {
+  "id": "w-0074",
+  "word": "recommend",
+  "pos": "v.",
+  "zh": "推薦；建議",
+  "example": "The consultant recommended hiring more support staff.",
+  "exampleZh": "顧問建議多僱用一些支援人員。",
+  "collocations": [
+   "highly recommend",
+   "be recommended for"
+  ],
+  "topic": "office",
+  "level": 2
+ },
+ {
+  "id": "w-0075",
+  "word": "defective",
+  "pos": "adj.",
+  "zh": "有瑕疵的",
+  "example": "Defective items will be replaced at no charge.",
+  "exampleZh": "瑕疵品將免費更換。",
+  "collocations": [
+   "defective product",
+   "defective part"
+  ],
+  "topic": "manufacturing",
+  "level": 2
+ },
+ {
+  "id": "w-0076",
+  "word": "benefits",
+  "pos": "n.",
+  "zh": "（員工）福利",
+  "example": "The company offers excellent benefits, including health insurance.",
+  "exampleZh": "公司提供優渥的福利，包括健康保險。",
+  "collocations": [
+   "employee benefits",
+   "benefits package"
+  ],
+  "topic": "hr",
+  "level": 2
+ },
+ {
+  "id": "w-0077",
+  "word": "lease",
+  "pos": "n.",
+  "zh": "租約",
+  "example": "The lease on our office expires in December.",
+  "exampleZh": "我們辦公室的租約十二月到期。",
+  "collocations": [
+   "sign a lease",
+   "lease agreement"
+  ],
+  "topic": "housing",
+  "level": 2
+ },
+ {
+  "id": "w-0078",
+  "word": "transfer",
+  "pos": "v.",
+  "zh": "調職；轉移",
+  "example": "She will transfer to the Singapore branch in May.",
+  "exampleZh": "她五月會調到新加坡分公司。",
+  "collocations": [
+   "transfer to",
+   "transfer funds"
+  ],
+  "topic": "hr",
+  "level": 2
+ },
+ {
+  "id": "w-0079",
+  "word": "register",
+  "pos": "v.",
+  "zh": "登記；報名",
+  "example": "You must register for the seminar by June 10.",
+  "exampleZh": "您必須在六月十日前報名研討會。",
+  "collocations": [
+   "register for",
+   "register online"
+  ],
+  "topic": "events",
+  "level": 2
+ },
+ {
+  "id": "w-0080",
+  "word": "efficient",
+  "pos": "adj.",
+  "zh": "有效率的",
+  "example": "The new machines are faster and more energy efficient.",
+  "exampleZh": "新機器速度更快，也更省電。",
+  "collocations": [
+   "energy efficient",
+   "efficient system"
+  ],
+  "topic": "manufacturing",
+  "level": 2
+ },
+ {
+  "id": "w-0081",
+  "word": "destination",
+  "pos": "n.",
+  "zh": "目的地",
+  "example": "The island is a popular vacation destination.",
+  "exampleZh": "這座島是熱門的度假勝地。",
+  "collocations": [
+   "tourist destination",
+   "final destination"
+  ],
+  "topic": "travel",
+  "level": 2
+ },
+ {
+  "id": "w-0082",
+  "word": "patient",
+  "pos": "n.",
+  "zh": "病患",
+  "example": "New patients should arrive fifteen minutes early.",
+  "exampleZh": "初診病患應提早十五分鐘到達。",
+  "collocations": [
+   "treat a patient",
+   "patient records"
+  ],
+  "topic": "health",
+  "level": 2
+ },
+ {
+  "id": "w-0083",
+  "word": "catering",
+  "pos": "n.",
+  "zh": "外燴服務",
+  "example": "Who is handling the catering for the awards dinner?",
+  "exampleZh": "頒獎晚宴的外燴由誰負責？",
+  "collocations": [
+   "catering service",
+   "catering company"
+  ],
+  "topic": "dining",
+  "level": 2
+ },
+ {
+  "id": "w-0084",
+  "word": "upgrade",
+  "pos": "v.",
+  "zh": "升級",
+  "example": "We upgraded our network to handle more users.",
+  "exampleZh": "我們升級了網路，以支援更多使用者。",
+  "collocations": [
+   "upgrade a system",
+   "upgrade to"
+  ],
+  "topic": "technology",
+  "level": 2
+ },
+ {
+  "id": "w-0085",
+  "word": "consecutive",
+  "pos": "adj.",
+  "zh": "連續的",
+  "example": "Sales have risen for three consecutive months.",
+  "exampleZh": "銷售額已連續三個月上升。",
+  "collocations": [
+   "consecutive days",
+   "for the third consecutive year"
+  ],
+  "topic": "finance",
+  "level": 3
+ },
+ {
+  "id": "w-0086",
+  "word": "delegate",
+  "pos": "v.",
+  "zh": "委派；分派（工作）",
+  "example": "Good managers know how to delegate tasks.",
+  "exampleZh": "好的主管懂得分派工作。",
+  "collocations": [
+   "delegate tasks",
+   "delegate responsibility to"
+  ],
+  "topic": "office",
+  "level": 3
+ },
+ {
+  "id": "w-0087",
+  "word": "incentive",
+  "pos": "n.",
+  "zh": "獎勵；誘因",
+  "example": "The bonus is an incentive for staff to meet sales goals.",
+  "exampleZh": "獎金是激勵員工達成業績目標的誘因。",
+  "collocations": [
+   "financial incentive",
+   "incentive program"
+  ],
+  "topic": "hr",
+  "level": 3
+ },
+ {
+  "id": "w-0088",
+  "word": "renovation",
+  "pos": "n.",
+  "zh": "翻修；整修",
+  "example": "The library will close for renovation in July.",
+  "exampleZh": "圖書館七月將閉館整修。",
+  "collocations": [
+   "under renovation",
+   "renovation project"
+  ],
+  "topic": "housing",
+  "level": 3
+ },
+ {
+  "id": "w-0089",
+  "word": "eligible",
+  "pos": "adj.",
+  "zh": "有資格的",
+  "example": "Full-time staff are eligible for paid leave after six months.",
+  "exampleZh": "全職員工滿六個月後有資格請有薪假。",
+  "collocations": [
+   "be eligible for",
+   "be eligible to"
+  ],
+  "topic": "hr",
+  "level": 3
+ },
+ {
+  "id": "w-0090",
+  "word": "durable",
+  "pos": "adj.",
+  "zh": "耐用的",
+  "example": "The suitcase is made of light but durable material.",
+  "exampleZh": "這個行李箱以輕巧但耐用的材質製成。",
+  "collocations": [
+   "durable material",
+   "durable goods"
+  ],
+  "topic": "manufacturing",
+  "level": 3
+ },
+ {
+  "id": "w-0091",
+  "word": "manager",
+  "pos": "n.",
+  "zh": "經理；主管",
+  "example": "The store manager handles all customer complaints.",
+  "exampleZh": "店經理負責處理所有顧客投訴。",
+  "collocations": [
+   "branch manager",
+   "project manager"
+  ],
+  "topic": "office",
+  "level": 1
+ },
+ {
+  "id": "w-0092",
+  "word": "deliver",
+  "pos": "v.",
+  "zh": "遞送；發表（演說）",
+  "example": "The furniture will be delivered on Saturday morning.",
+  "exampleZh": "家具將在週六早上送達。",
+  "collocations": [
+   "deliver a package",
+   "deliver a speech"
+  ],
+  "topic": "purchasing",
+  "level": 1
+ },
+ {
+  "id": "w-0093",
+  "word": "purchase",
+  "pos": "v.",
+  "zh": "購買",
+  "example": "Tickets can be purchased at the front desk.",
+  "exampleZh": "票可以在櫃檯購買。",
+  "collocations": [
+   "purchase a ticket",
+   "purchase online"
+  ],
+  "topic": "purchasing",
+  "level": 1
+ },
+ {
+  "id": "w-0094",
+  "word": "include",
+  "pos": "v.",
+  "zh": "包含",
+  "example": "The price includes tax and shipping.",
+  "exampleZh": "價格含稅及運費。",
+  "collocations": [
+   "be included in",
+   "include a fee"
+  ],
+  "topic": "finance",
+  "level": 1
+ },
+ {
+  "id": "w-0095",
+  "word": "luggage",
+  "pos": "n.",
+  "zh": "行李",
+  "example": "Please do not leave your luggage unattended.",
+  "exampleZh": "請勿讓行李無人看管。",
+  "collocations": [
+   "carry-on luggage",
+   "check luggage"
+  ],
+  "topic": "travel",
+  "level": 1
+ },
+ {
+  "id": "w-0096",
+  "word": "reduce",
+  "pos": "v.",
+  "zh": "減少",
+  "example": "Turning off unused lights reduces energy costs.",
+  "exampleZh": "關掉不用的燈可以減少能源費用。",
+  "collocations": [
+   "reduce costs",
+   "reduce waste"
+  ],
+  "topic": "manufacturing",
+  "level": 1
+ },
+ {
+  "id": "w-0097",
+  "word": "website",
+  "pos": "n.",
+  "zh": "網站",
+  "example": "The full menu is posted on our website.",
+  "exampleZh": "完整菜單公布在我們的網站上。",
+  "collocations": [
+   "company website",
+   "visit a website"
+  ],
+  "topic": "technology",
+  "level": 1
+ },
+ {
+  "id": "w-0098",
+  "word": "experience",
+  "pos": "n.",
+  "zh": "經驗",
+  "example": "She has ten years of experience in event planning.",
+  "exampleZh": "她有十年的活動企劃經驗。",
+  "collocations": [
+   "work experience",
+   "previous experience"
+  ],
+  "topic": "hr",
+  "level": 1
+ },
+ {
+  "id": "w-0099",
+  "word": "damage",
+  "pos": "v.",
+  "zh": "損壞",
+  "example": "Several boxes were damaged during shipping.",
+  "exampleZh": "有幾個箱子在運送途中受損。",
+  "collocations": [
+   "be badly damaged",
+   "damage equipment"
+  ],
+  "topic": "manufacturing",
+  "level": 1
+ },
+ {
+  "id": "w-0100",
+  "word": "negotiate",
+  "pos": "v.",
+  "zh": "談判；協商",
+  "example": "We negotiated a lower price with the supplier.",
+  "exampleZh": "我們與供應商談到了較低的價格。",
+  "collocations": [
+   "negotiate a contract",
+   "negotiate with"
+  ],
+  "topic": "purchasing",
+  "level": 2
+ },
+ {
+  "id": "w-0101",
+  "word": "merchandise",
+  "pos": "n.",
+  "zh": "商品",
+  "example": "All merchandise in this section is half price.",
+  "exampleZh": "這一區的所有商品都是半價。",
+  "collocations": [
+   "display merchandise",
+   "damaged merchandise"
+  ],
+  "topic": "marketing",
+  "level": 2
+ },
+ {
+  "id": "w-0102",
+  "word": "survey",
+  "pos": "n.",
+  "zh": "問卷調查",
+  "example": "More than 500 shoppers completed the survey.",
+  "exampleZh": "超過 500 名購物者填完問卷。",
+  "collocations": [
+   "conduct a survey",
+   "customer survey"
+  ],
+  "topic": "marketing",
+  "level": 2
+ },
+ {
+  "id": "w-0103",
+  "word": "qualified",
+  "pos": "adj.",
+  "zh": "符合資格的；能勝任的",
+  "example": "We received applications from many qualified people.",
+  "exampleZh": "我們收到許多合格人選的應徵。",
+  "collocations": [
+   "highly qualified",
+   "be qualified for"
+  ],
+  "topic": "hr",
+  "level": 2
+ },
+ {
+  "id": "w-0104",
+  "word": "branch",
+  "pos": "n.",
+  "zh": "分公司；分行",
+  "example": "The bank will open a new branch downtown.",
+  "exampleZh": "這家銀行將在市中心開設新分行。",
+  "collocations": [
+   "branch office",
+   "local branch"
+  ],
+  "topic": "finance",
+  "level": 2
+ },
+ {
+  "id": "w-0105",
+  "word": "conduct",
+  "pos": "v.",
+  "zh": "進行；執行",
+  "example": "An outside firm will conduct the inspection.",
+  "exampleZh": "將由外部公司進行檢查。",
+  "collocations": [
+   "conduct research",
+   "conduct an interview"
+  ],
+  "topic": "manufacturing",
+  "level": 2
+ },
+ {
+  "id": "w-0106",
+  "word": "cuisine",
+  "pos": "n.",
+  "zh": "料理；菜系",
+  "example": "The restaurant is known for its Thai cuisine.",
+  "exampleZh": "這家餐廳以泰式料理聞名。",
+  "collocations": [
+   "local cuisine",
+   "traditional cuisine"
+  ],
+  "topic": "dining",
+  "level": 2
+ },
+ {
+  "id": "w-0107",
+  "word": "notify",
+  "pos": "v.",
+  "zh": "通知",
+  "example": "Please notify the front desk if you plan to check out late.",
+  "exampleZh": "若您打算延後退房，請通知櫃檯。",
+  "collocations": [
+   "notify someone of",
+   "be notified by"
+  ],
+  "topic": "travel",
+  "level": 2
+ },
+ {
+  "id": "w-0108",
+  "word": "property",
+  "pos": "n.",
+  "zh": "房地產；財產",
+  "example": "The agent showed us three properties near the station.",
+  "exampleZh": "仲介帶我們看了車站附近的三間房產。",
+  "collocations": [
+   "commercial property",
+   "property manager"
+  ],
+  "topic": "housing",
+  "level": 2
+ },
+ {
+  "id": "w-0109",
+  "word": "exhibit",
+  "pos": "v.",
+  "zh": "展出；展示",
+  "example": "Over eighty companies will exhibit at the trade show.",
+  "exampleZh": "超過八十家公司將在商展中參展。",
+  "collocations": [
+   "exhibit at",
+   "exhibit products"
+  ],
+  "topic": "events",
+  "level": 2
+ },
+ {
+  "id": "w-0110",
+  "word": "device",
+  "pos": "n.",
+  "zh": "裝置",
+  "example": "The app works on any mobile device.",
+  "exampleZh": "這款 App 可在任何行動裝置上使用。",
+  "collocations": [
+   "mobile device",
+   "electronic device"
+  ],
+  "topic": "technology",
+  "level": 2
+ },
+ {
+  "id": "w-0111",
+  "word": "insurance",
+  "pos": "n.",
+  "zh": "保險",
+  "example": "Does your insurance cover dental care?",
+  "exampleZh": "你的保險有給付牙科治療嗎？",
+  "collocations": [
+   "health insurance",
+   "insurance policy"
+  ],
+  "topic": "health",
+  "level": 2
+ },
+ {
+  "id": "w-0112",
+  "word": "supervise",
+  "pos": "v.",
+  "zh": "監督；督導",
+  "example": "Ms. Reyes supervises a team of twelve engineers.",
+  "exampleZh": "Reyes 女士督導一支十二人的工程師團隊。",
+  "collocations": [
+   "supervise a team",
+   "closely supervise"
+  ],
+  "topic": "office",
+  "level": 2
+ },
+ {
+  "id": "w-0113",
+  "word": "deposit",
+  "pos": "n.",
+  "zh": "訂金；押金；存款",
+  "example": "A deposit of one month's rent is required.",
+  "exampleZh": "需繳納一個月租金作為押金。",
+  "collocations": [
+   "security deposit",
+   "pay a deposit"
+  ],
+  "topic": "housing",
+  "level": 2
+ },
+ {
+  "id": "w-0114",
+  "word": "fare",
+  "pos": "n.",
+  "zh": "（交通）票價；車資",
+  "example": "Bus fares will go up by ten cents in January.",
+  "exampleZh": "公車票價一月將調漲十分錢。",
+  "collocations": [
+   "bus fare",
+   "round-trip fare"
+  ],
+  "topic": "travel",
+  "level": 2
+ },
+ {
+  "id": "w-0115",
+  "word": "comprehensive",
+  "pos": "adj.",
+  "zh": "全面的；詳盡的",
+  "example": "The guide provides a comprehensive list of local hotels.",
+  "exampleZh": "這本指南提供一份詳盡的當地飯店清單。",
+  "collocations": [
+   "comprehensive review",
+   "comprehensive training"
+  ],
+  "topic": "travel",
+  "level": 3
+ },
+ {
+  "id": "w-0116",
+  "word": "fluctuate",
+  "pos": "v.",
+  "zh": "波動",
+  "example": "Fuel prices tend to fluctuate during the summer.",
+  "exampleZh": "燃料價格在夏季往往會波動。",
+  "collocations": [
+   "fluctuate widely",
+   "prices fluctuate"
+  ],
+  "topic": "finance",
+  "level": 3
+ },
+ {
+  "id": "w-0117",
+  "word": "unanimous",
+  "pos": "adj.",
+  "zh": "一致同意的",
+  "example": "The board reached a unanimous decision to expand.",
+  "exampleZh": "董事會一致決定擴大營運。",
+  "collocations": [
+   "unanimous decision",
+   "unanimous vote"
+  ],
+  "topic": "office",
+  "level": 3
+ },
+ {
+  "id": "w-0118",
+  "word": "perishable",
+  "pos": "adj.",
+  "zh": "易腐壞的",
+  "example": "Perishable food must be kept refrigerated.",
+  "exampleZh": "易腐壞的食品必須冷藏。",
+  "collocations": [
+   "perishable goods",
+   "perishable items"
+  ],
+  "topic": "dining",
+  "level": 3
+ },
+ {
+  "id": "w-0119",
+  "word": "allocate",
+  "pos": "v.",
+  "zh": "分配；撥給",
+  "example": "The firm allocated more funds to online advertising.",
+  "exampleZh": "公司撥了更多經費給網路廣告。",
+  "collocations": [
+   "allocate funds",
+   "allocate resources"
+  ],
+  "topic": "finance",
+  "level": 3
+ },
+ {
+  "id": "w-0120",
+  "word": "diagnose",
+  "pos": "v.",
+  "zh": "診斷；判斷（問題原因）",
+  "example": "The technician quickly diagnosed the problem with the server.",
+  "exampleZh": "技術人員很快就找出伺服器的問題。",
+  "collocations": [
+   "diagnose a problem",
+   "be diagnosed with"
+  ],
+  "topic": "health",
+  "level": 3
+ },
+ {
+  "id": "w-0121",
+  "word": "document",
+  "pos": "n.",
+  "zh": "文件",
+  "example": "Please sign both copies of the document.",
+  "exampleZh": "請在兩份文件上都簽名。",
+  "collocations": [
+   "sign a document",
+   "legal document"
+  ],
+  "topic": "office",
+  "level": 1
+ },
+ {
+  "id": "w-0122",
+  "word": "visitor",
+  "pos": "n.",
+  "zh": "訪客",
+  "example": "Visitors must sign in at the reception desk.",
+  "exampleZh": "訪客必須在接待櫃檯登記。",
+  "collocations": [
+   "visitor pass",
+   "visitor center"
+  ],
+  "topic": "office",
+  "level": 1
+ },
+ {
+  "id": "w-0123",
+  "word": "cost",
+  "pos": "n.",
+  "zh": "費用；成本",
+  "example": "The cost of raw materials has gone up again.",
+  "exampleZh": "原物料成本又上漲了。",
+  "collocations": [
+   "at no extra cost",
+   "cover the cost"
+  ],
+  "topic": "finance",
+  "level": 1
+ },
+ {
+  "id": "w-0124",
+  "word": "prepare",
+  "pos": "v.",
+  "zh": "準備",
+  "example": "The kitchen staff prepares lunch for 200 people daily.",
+  "exampleZh": "廚房人員每天準備 200 人份的午餐。",
+  "collocations": [
+   "prepare for",
+   "prepare a report"
+  ],
+  "topic": "dining",
+  "level": 1
+ },
+ {
+  "id": "w-0125",
+  "word": "sale",
+  "pos": "n.",
+  "zh": "銷售；特賣",
+  "example": "The shoe store is having a sale this weekend.",
+  "exampleZh": "這家鞋店本週末有特賣。",
+  "collocations": [
+   "on sale",
+   "for sale"
+  ],
+  "topic": "marketing",
+  "level": 1
+ },
+ {
+  "id": "w-0126",
+  "word": "medicine",
+  "pos": "n.",
+  "zh": "藥；藥物",
+  "example": "Take this medicine twice a day after meals.",
+  "exampleZh": "這種藥一天兩次，飯後服用。",
+  "collocations": [
+   "take medicine",
+   "cold medicine"
+  ],
+  "topic": "health",
+  "level": 1
+ },
+ {
+  "id": "w-0127",
+  "word": "rent",
+  "pos": "n.",
+  "zh": "租金",
+  "example": "The rent includes water and Internet service.",
+  "exampleZh": "租金包含水費和網路費。",
+  "collocations": [
+   "pay the rent",
+   "monthly rent"
+  ],
+  "topic": "housing",
+  "level": 1
+ },
+ {
+  "id": "w-0128",
+  "word": "factory",
+  "pos": "n.",
+  "zh": "工廠",
+  "example": "The factory produces 5,000 bicycles a month.",
+  "exampleZh": "這家工廠每月生產 5,000 輛腳踏車。",
+  "collocations": [
+   "factory worker",
+   "factory tour"
+  ],
+  "topic": "manufacturing",
+  "level": 1
+ },
+ {
+  "id": "w-0129",
+  "word": "event",
+  "pos": "n.",
+  "zh": "活動",
+  "example": "Nearly 300 people signed up for the charity event.",
+  "exampleZh": "將近 300 人報名這場慈善活動。",
+  "collocations": [
+   "host an event",
+   "upcoming event"
+  ],
+  "topic": "events",
+  "level": 1
+ },
+ {
+  "id": "w-0130",
+  "word": "representative",
+  "pos": "n.",
+  "zh": "代表；專員",
+  "example": "A sales representative will contact you shortly.",
+  "exampleZh": "業務代表很快會與您聯絡。",
+  "collocations": [
+   "sales representative",
+   "customer service representative"
+  ],
+  "topic": "marketing",
+  "level": 2
+ },
+ {
+  "id": "w-0131",
+  "word": "procedure",
+  "pos": "n.",
+  "zh": "程序；步驟",
+  "example": "Follow the safety procedures when using this machine.",
+  "exampleZh": "使用這台機器時請遵守安全程序。",
+  "collocations": [
+   "standard procedure",
+   "follow a procedure"
+  ],
+  "topic": "manufacturing",
+  "level": 2
+ },
+ {
+  "id": "w-0132",
+  "word": "temporary",
+  "pos": "adj.",
+  "zh": "暫時的；臨時的",
+  "example": "We hired temporary workers for the holiday season.",
+  "exampleZh": "我們為節慶旺季僱用了臨時工。",
+  "collocations": [
+   "temporary staff",
+   "temporary closure"
+  ],
+  "topic": "hr",
+  "level": 2
+ },
+ {
+  "id": "w-0133",
+  "word": "expire",
+  "pos": "v.",
+  "zh": "到期；失效",
+  "example": "Your membership will expire at the end of March.",
+  "exampleZh": "您的會員資格將在三月底到期。",
+  "collocations": [
+   "expire on",
+   "expired license"
+  ],
+  "topic": "purchasing",
+  "level": 2
+ },
+ {
+  "id": "w-0134",
+  "word": "relocate",
+  "pos": "v.",
+  "zh": "搬遷；調任",
+  "example": "The firm plans to relocate its headquarters to Denver.",
+  "exampleZh": "公司計畫將總部遷至丹佛。",
+  "collocations": [
+   "relocate to",
+   "relocate an office"
+  ],
+  "topic": "office",
+  "level": 2
+ },
+ {
+  "id": "w-0135",
+  "word": "quarter",
+  "pos": "n.",
+  "zh": "季度",
+  "example": "Profits rose sharply in the second quarter.",
+  "exampleZh": "第二季獲利大幅成長。",
+  "collocations": [
+   "first quarter",
+   "quarterly report"
+  ],
+  "topic": "finance",
+  "level": 2
+ },
+ {
+  "id": "w-0136",
+  "word": "beverage",
+  "pos": "n.",
+  "zh": "飲料",
+  "example": "Beverages will be served during the break.",
+  "exampleZh": "休息時間會供應飲料。",
+  "collocations": [
+   "hot beverage",
+   "alcoholic beverage"
+  ],
+  "topic": "dining",
+  "level": 2
+ },
+ {
+  "id": "w-0137",
+  "word": "departure",
+  "pos": "n.",
+  "zh": "出發；啟程",
+  "example": "Please check the departure time on your ticket.",
+  "exampleZh": "請查看票上的出發時間。",
+  "collocations": [
+   "departure time",
+   "departure gate"
+  ],
+  "topic": "travel",
+  "level": 2
+ },
+ {
+  "id": "w-0138",
+  "word": "inspect",
+  "pos": "v.",
+  "zh": "檢查",
+  "example": "Every vehicle is inspected before it leaves the plant.",
+  "exampleZh": "每輛車出廠前都會經過檢查。",
+  "collocations": [
+   "carefully inspect",
+   "inspect a site"
+  ],
+  "topic": "manufacturing",
+  "level": 2
+ },
+ {
+  "id": "w-0139",
+  "word": "keynote",
+  "pos": "n.",
+  "zh": "（大會）主題演講",
+  "example": "Dr. Alvarez will give the keynote at this year's conference.",
+  "exampleZh": "Alvarez 博士將在今年的大會發表主題演講。",
+  "collocations": [
+   "keynote speaker",
+   "keynote address"
+  ],
+  "topic": "events",
+  "level": 2
+ },
+ {
+  "id": "w-0140",
+  "word": "subscribe",
+  "pos": "v.",
+  "zh": "訂閱",
+  "example": "Over 10,000 readers subscribe to our newsletter.",
+  "exampleZh": "超過 10,000 名讀者訂閱我們的電子報。",
+  "collocations": [
+   "subscribe to"
+  ],
+  "topic": "marketing",
+  "level": 2
+ },
+ {
+  "id": "w-0141",
+  "word": "resident",
+  "pos": "n.",
+  "zh": "居民；住戶",
+  "example": "Residents may use the swimming pool free of charge.",
+  "exampleZh": "住戶可免費使用游泳池。",
+  "collocations": [
+   "local resident",
+   "building resident"
+  ],
+  "topic": "housing",
+  "level": 2
+ },
+ {
+  "id": "w-0142",
+  "word": "password",
+  "pos": "n.",
+  "zh": "密碼",
+  "example": "Your password must contain at least eight characters.",
+  "exampleZh": "您的密碼至少須有八個字元。",
+  "collocations": [
+   "reset a password",
+   "enter a password"
+  ],
+  "topic": "technology",
+  "level": 2
+ },
+ {
+  "id": "w-0143",
+  "word": "symptom",
+  "pos": "n.",
+  "zh": "症狀",
+  "example": "Call your doctor if the symptoms last more than a week.",
+  "exampleZh": "若症狀持續超過一週，請聯絡醫師。",
+  "collocations": [
+   "cold symptoms",
+   "common symptom"
+  ],
+  "topic": "health",
+  "level": 2
+ },
+ {
+  "id": "w-0144",
+  "word": "minutes",
+  "pos": "n.",
+  "zh": "會議紀錄",
+  "example": "The minutes of the last meeting were sent to all members.",
+  "exampleZh": "上次會議的紀錄已寄給所有成員。",
+  "collocations": [
+   "meeting minutes",
+   "take the minutes"
+  ],
+  "topic": "office",
+  "level": 2
+ },
+ {
+  "id": "w-0145",
+  "word": "anticipate",
+  "pos": "v.",
+  "zh": "預期；預料",
+  "example": "We anticipate strong demand for the new model.",
+  "exampleZh": "我們預期新機型的需求會很強勁。",
+  "collocations": [
+   "anticipate a problem",
+   "widely anticipated"
+  ],
+  "topic": "marketing",
+  "level": 3
+ },
+ {
+  "id": "w-0146",
+  "word": "mandatory",
+  "pos": "adj.",
+  "zh": "強制的；必須的",
+  "example": "Attendance at the training session is mandatory.",
+  "exampleZh": "訓練課程必須參加。",
+  "collocations": [
+   "mandatory training",
+   "mandatory for"
+  ],
+  "topic": "hr",
+  "level": 3
+ },
+ {
+  "id": "w-0147",
+  "word": "prospective",
+  "pos": "adj.",
+  "zh": "潛在的；可能成為…的",
+  "example": "The agent gave prospective buyers a tour of the house.",
+  "exampleZh": "仲介帶有意購屋的人參觀房子。",
+  "collocations": [
+   "prospective client",
+   "prospective employer"
+  ],
+  "topic": "housing",
+  "level": 3
+ },
+ {
+  "id": "w-0148",
+  "word": "obsolete",
+  "pos": "adj.",
+  "zh": "過時的；淘汰的",
+  "example": "The old software became obsolete within five years.",
+  "exampleZh": "舊軟體不到五年就過時了。",
+  "collocations": [
+   "become obsolete",
+   "obsolete equipment"
+  ],
+  "topic": "technology",
+  "level": 3
+ },
+ {
+  "id": "w-0149",
+  "word": "deteriorate",
+  "pos": "v.",
+  "zh": "惡化；變差",
+  "example": "Paint deteriorates quickly in humid conditions.",
+  "exampleZh": "油漆在潮濕環境中很快就會劣化。",
+  "collocations": [
+   "deteriorate rapidly",
+   "deteriorating conditions"
+  ],
+  "topic": "housing",
+  "level": 3
+ },
+ {
+  "id": "w-0150",
+  "word": "waive",
+  "pos": "v.",
+  "zh": "免除；放棄（權利）",
+  "example": "The bank agreed to waive the late fee.",
+  "exampleZh": "銀行同意免收滯納金。",
+  "collocations": [
+   "waive a fee",
+   "waive a requirement"
+  ],
+  "topic": "finance",
+  "level": 3
+ }
+]
