@@ -1,0 +1,9 @@
+node_modules
+dist
+blind
+test-results
+playwright-report
+.DS_Store
+*.local
+# 進度檔屬於個人資料,不可放進 repo
+toeic-progress*.json
